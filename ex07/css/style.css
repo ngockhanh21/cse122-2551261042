@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F0F0F0;
+    margin: 0;
+    padding: 24px;
+    color: #222222;
+}
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 16px;
+}
+.than-bai {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 20px;
+    padding: 22px 24px;
+}
+.vach-ngan {
+    background-color: #E0E0E0;
+    width: 1px;
+    height: 100%;
+    max-height: 275px;
+}
+.anh-sp {
+    float: right;
+    width: 185px;
+    margin: 0 0 12px 14px;
+}
+.tieu-de {
+    color: #C8102E;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+.tieu-de::before {
+    content: "□ ";
+}
+.cot-phai h2:nth-of-type(2) {
+    margin-top: 16px;
+}
+ul {
+    margin: 0 0 16px;
+    padding-left: 20px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+li {
+    margin-bottom: 6px;
+}
+.cot-trai {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 215px;
+    
+}
