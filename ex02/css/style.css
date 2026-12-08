@@ -57,6 +57,22 @@ p {
     margin-bottom: 16px;
 }
 
+.noi-dung {
+    overflow: auto;
+}
+
+.chan-trang {
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-img);
+}
+
+.chan-trang p {
+    text-align: center;
+    font-style: italic;
+    font-size: 15px;
+    margin-bottom: 0;
+}
 @media (max-width: 600px) {
     .anh-noi {
         float: none;
