@@ -1,3 +1,13 @@
+:root {
+    --bg-gold-start: #C9A227;
+    --bg-gold-end: #A8861B;
+    --text-white: #FFFFFF;
+    --border-img: rgba(255, 255, 255, 0.85);
+    --shadow-card: rgba(0, 0, 0, 0.25);
+    --shadow-text: rgba(0, 0, 0, 0.5);
+    --fallback-bg: rgba(255, 255, 255, 0.2);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -16,25 +26,24 @@ body {
 .banner {
     max-width: 820px;
     margin: 0 auto; 
-    background: linear-gradient(160deg, #C9A227, #A8861B);
-    color: #FFFFFF;
+    background: linear-gradient(160deg, var(--bg-gold-start), var(--bg-gold-end));
+    color: var(--text-white);
     padding: 28px 36px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 4px 12px var(--shadow-card);
     overflow: auto; 
 }
 
 h1 {
-    color: #FFFFFF;
+    color: var(--text-white);
     font-size: 26px;
     text-align: center;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
-    margin-top: 0;
+    text-shadow: 1px 1px 3px var(--shadow-text);
     margin-bottom: 22px;
 }
 
 .anh-noi {
     width: 260px;
-    border: 3px solid rgba(255, 255, 255, 0.85);
+    border: 3px solid var(--border-img);
     float: right;
     margin: 0 0 14px 18px;
     border-radius: 4px;
@@ -44,7 +53,6 @@ p {
     text-align: justify;
     line-height: 1.6;
     font-size: 16px;
-    margin-top: 0;
     margin-bottom: 16px;
 }
 
