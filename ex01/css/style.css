@@ -7,6 +7,17 @@
     --color-blue: #0033CC;
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #121212;
+        --bg-card: #1f1e18;
+        --border-card: #5c5c5c;
+        --bg-title: #3d1d28;
+        --color-red: #ff6b6b;
+        --color-blue: #6ea8fe;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
