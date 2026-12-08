@@ -19,7 +19,8 @@ body, h1, p {
 
 body {
     font-family: "Times New Roman", serif;
-    background-color: #f4f4f4;
+    background: linear-gradient(160deg, var(--bg-gold-start), var(--bg-gold-end));
+    min-height: 100vh;
     padding: 20px;
 }
 
