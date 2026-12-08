@@ -1,0 +1,11 @@
+# Tệp rác hệ điều hành (Windows / macOS)
+.DS_Store
+Thumbs.db
+
+# Thư mục cấu hình IDE / Editor
+.vscode/
+.idea/
+
+# Thư viện & thư mục build
+node_modules/
+dist/
