@@ -1,0 +1,73 @@
+# CSE122 - Phát triển ứng dụng web cơ bản
+
+Repository lưu trữ toàn bộ bài tập thực hành môn **CSE122 - Phát triển ứng dụng web cơ bản**. Mỗi bài tập được tổ chức trong các thư mục riêng biệt, với các tệp mã nguồn và các tài nguyên liên quan.
+
+## Mô tả
+
+Chuỗi bài tập thực hành rèn luyện kĩ năng xây dựng giao diện web từ cơ bản đến nâng cao bằng HTML5, CSS3 và JavaScrpit thuần túy, không sử dụng framework hay công cụ build.
+
+Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
+
+- Cấu trúc thư mục chuẩn: mỗi bài tập nằm trong thư mục `exNN` gồm:
+  - `exNN/index.html`: tệp HTML chính của bài tập.
+  - `exNN/css/style.css`: tệp CSS chứa các quy tắc định dạng cho bài tập.
+  - `exNN/js/script.js`: tệp JavaScript chứa các đoạn mã xử lý logic cho bài tập.
+  - `exNN/images/`: thư mục chứa các tài nguyên bổ sung như hình ảnh.
+  - `exNN/README.md`: tệp README mô tả chi tiết về bài tập, yêu cầu và hướng dẫn thực hiện.
+- HTML5 ngữ nghĩa: sử dụng các thẻ HTML5 như `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>` để tạo cấu trúc rõ ràng và dễ hiểu.
+- Quản lí biến màu: khai báo tập trung bảng màu trong `:root` để dễ dàng thay đổi và duy trì.
+- Thiết kế đáp ứng: bổ sung điểm ngắt `@media` để giao diện hiển thị tốt trên nhiều thiết bị khác nhau.
+
+## Hướng dẫn sử dụng
+
+1. Clone repository về máy tính:
+
+   ```bash
+   git clone https://github.com/ngockhanh21/cse122-2551261042.git 
+   cd cse122-2551261042
+   ```
+
+2. Mở thư mục bài tập mong muốn bằng VS Code hoặc các trình soạn thảo tương thích.
+3. Mở tệp `index.html` trong trình duyệt để xem kết quả.
+
+## Thư mục bài tập
+
+| Bài tập | Thư mục | Chủ đề |
+| :--- | :--- | :--- |
+| Bài 01 | [ex01](ex01/) | Trang thơ "Bốn mùa" |
+| Bài 02 | [ex02](ex02/) | Quảng cáo tour du lịch "Hành trình Trung Hoa" |
+| Bài 03 | [ex03](ex03/) | Trang giới thiệu Di sản Vịnh Hạ Long" |
+| Bài 04 | [ex04](ex04/) | Trang giới thiệu Thành phố Đà Nẵng |
+
+## Cấu trúc thư mục
+
+```
+.
+├── ex01/
+│   ├── index.html
+│   └── css/
+│       └── style.css  
+├── ex02/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+├── ex03/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+└── ex04/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    └── images/
+```
+
+## Liên hệ
+
+- Họ và tên: Bùi Ngọc Khánh
+- Mã sinh viên: 2551261042
+- Lớp: 67TTNT1
+- Trường: Đại học Thủy Lợi
+- Email: [khanhngocbui.ai@gmail.com](khanhngocbui.ai@gmail.com)
