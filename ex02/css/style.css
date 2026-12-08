@@ -44,6 +44,10 @@ h1 {
 
 .anh-noi {
     width: 260px;
+    height: auto;
+    min-height: 170px;
+    background-color: var(--fallback-bg);
+    color: var(--text-white);
     border: 3px solid var(--border-img);
     float: right;
     margin: 0 0 14px 18px;
