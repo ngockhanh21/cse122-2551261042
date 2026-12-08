@@ -42,10 +42,15 @@ h1 {
     font-weight: bold;
     text-transform: uppercase;
     padding: 8px 0;
+    margin: -24px -24px 20px -24px;
 }
 
 .kho-tho {
     margin: 14px 0;
+}
+
+.kho-tho:last-child {
+    margin-bottom: 0;
 }
 
 .kho {
