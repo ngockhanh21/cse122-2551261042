@@ -41,7 +41,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 
 ## Cấu trúc thư mục
 
-```
+```text
 .
 ├── ex01/
 │   ├── index.html
