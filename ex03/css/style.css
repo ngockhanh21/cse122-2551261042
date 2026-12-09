@@ -95,7 +95,7 @@ main {
     margin-bottom: 0; 
 }
 
-p.than-bai:first-of-type::first-letter {
+p.than-bai::first-letter {
     color: var(--primary);
     font-size: 3rem;
     font-weight: bold;
