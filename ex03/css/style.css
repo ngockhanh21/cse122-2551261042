@@ -1,35 +1,55 @@
+:root {
+    --primary: #0b3d5c;
+    --gradient-start: #7ec8e3;
+    --gradient-end: #0a5c8a;
+    --bg-card: rgba(255, 255, 255, 0.95);
+    --text-white: #FFFFFF;
+    --text-body: #222222;
+    --shadow-card: rgba(0, 0, 0, 0.25);
+}
+
 * {
     box-sizing: border-box;
 }
+
 body {
     font-family: "Times New Roman", Times, serif;
     margin: 0;
     min-height: 100vh;
-    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    background: linear-gradient(180deg, var(--gradient-start), var(--gradient-end));
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 24px;
 }
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
 .bai-viet {
     width: 820px;
     max-width: 100%;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: var(--bg-card);
     border-radius: 10px;
     padding: 28px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 12px 30px var(--shadow-card);
     overflow: hidden;
 }
+
 .bai-viet h1 {
-    color: #0b3d5c;
+    color: var(--primary);
     text-align: center;
     font-size: 26px;
     margin-top: 0;
     margin-bottom: 18px;
 }
+
 .sapo {
-    background-color: #0b3d5c;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--text-white);
     font-style: italic;
     padding: 14px 18px;
     border-radius: 6px;
@@ -37,25 +57,29 @@ body {
     margin-top: 0;
     margin-bottom: 20px;
 }
+
 .anh-noi {
     float: right;
     width: 280px;
     margin: 0 0 12px 20px;
     border-radius: 6px;
 }
+
 .than-bai {
     text-align: justify;
     font-size: 16px;
     line-height: 1.65;
-    color: #222222;
+    color: var(--text-body);
     margin-top: 0;
     margin-bottom: 16px;
 }
+
 .bai-viet p:last-child {
     margin-bottom: 0; 
 }
+
 p.than-bai::first-letter {
-    color: #0b3d5c;
+    color: var(--primary);
     font-size: 3rem;
     font-weight: bold;
     float: left;
