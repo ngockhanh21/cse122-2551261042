@@ -88,3 +88,23 @@ p.than-bai:first-of-type::first-letter {
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
 }
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .bai-viet {
+        padding: 18px;
+    }
+
+    .bai-viet h1 {
+        font-size: 22px;
+    }
+
+    .anh-noi {
+        display: block;
+        width: 100%;
+        float: none;
+        margin: 0 0 16px 0;
+    }
+}
