@@ -38,6 +38,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 02 | [ex02](ex02/) | Quảng cáo tour du lịch "Hành trình Trung Hoa" |
 | Bài 03 | [ex03](ex03/) | Trang giới thiệu Di sản Vịnh Hạ Long" |
 | Bài 04 | [ex04](ex04/) | Trang giới thiệu Thành phố Đà Nẵng |
+| Bài 09 | [ex09](ex09/) | Trang Hồ sơ cá nhân trực tuyến |
 
 ## Cấu trúc thư mục
 
@@ -62,11 +63,16 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   │   └── style.css
 │   └── images/
 └── ex04/
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-    
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+├── ex09/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
 ```
 
 ## Liên hệ
