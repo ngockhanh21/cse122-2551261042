@@ -45,15 +45,19 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 .
 ├── ex01/
 │   ├── index.html
-│   └── css/
-│       └── style.css  
+│   ├── README.md
+│   ├──  css/
+│   │   └── style.css 
+│   └── images/
 ├── ex02/
 │   ├── index.html
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 ├── ex03/
 │   ├── index.html
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
 │   └── images/
@@ -62,6 +66,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
     ├── css/
     │   └── style.css
     └── images/
+    
 ```
 
 ## Liên hệ
