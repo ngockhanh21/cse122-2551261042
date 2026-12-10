@@ -165,3 +165,21 @@ main {
 .lien-ket-ngoai a:hover {
     color: var(--primary-dark);
 }
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai {
+        padding: 28px 20px;
+    }
+
+    .cot-phai {
+        padding: 24px 20px;
+    }
+}
