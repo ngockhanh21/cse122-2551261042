@@ -10,6 +10,28 @@
     --shadow-card: rgba(13, 63, 122, 0.14);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #5ba4f5;
+        --primary-dark: #0a2540;
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-main: #e2e8f0;
+        --text-muted: #cbd5e1;
+        --border-heading: #334155;
+        --chip-bg: #1e3a5f;
+        --shadow-card: rgba(0, 0, 0, 0.5);
+    }
+
+    .cot-trai {
+        background: linear-gradient(180deg, #1565C0, #0a2540);
+    }
+
+    .avatar {
+        color: #1565C0;
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
