@@ -62,7 +62,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   ├── css/
 │   │   └── style.css
 │   └── images/
-└── ex04/
+├── ex04/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
