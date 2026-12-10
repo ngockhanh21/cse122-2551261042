@@ -104,3 +104,30 @@ main {
     text-align: center;
     opacity: 0.9;
 }
+
+.cot-phai {
+    background-color: var(--bg-card);
+    padding: 32px 36px;
+}
+
+.muc-cv {
+    margin-bottom: 22px;
+}
+
+.muc-cv:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: bold;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--border-heading);
+    margin-bottom: 12px;
+}
+
+.muc-cv p {
+    font-size: 14.5px;
+    line-height: 1.6;
+}
