@@ -1,13 +1,21 @@
+:root {
+    --primary: #1565C0;
+    --accent: #C62828;
+    --bg-page: #f2f2f2;
+    --text-body: #222222;
+    --text-white: #FFFFFF;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
     font-family: "Times New Roman", Times, serif;
-    background-color: #f2f2f2;
+    background-color: var(--bg-page);
     margin: 0;
     padding: 24px;
-    color: #222222;
+    color: var(--text-body);
 }
 
 .article {
@@ -17,7 +25,7 @@ body {
 }
 
 h1 {
-    color: #1565C0;
+    color: var(--primary);
     font-size: 26px;
     text-transform: uppercase;
     text-align: center;
@@ -48,7 +56,7 @@ p {
 }
 
 p::first-letter {
-    color: #C62828;
+    color: var(--accent);
     font-size: 3rem;
     font-weight: bold;
     float: left;
@@ -57,8 +65,8 @@ p::first-letter {
 }
 
 .subtitle-bar {
-    background-color: #1565C0;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--text-white);
     text-align: right;
     font-size: 15px;
     padding: 6px 14px;
