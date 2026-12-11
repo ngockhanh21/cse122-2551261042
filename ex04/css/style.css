@@ -84,3 +84,25 @@ p {
 .subtitle-bar:hover {
     transform: translateX(4px);
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .article {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .article p::first-letter {
+        font-size: 2.2rem;
+    }
+}
