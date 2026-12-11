@@ -6,6 +6,20 @@
     --text-white: #FFFFFF;
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #4ea8de;
+        --accent: #ff6b6b;
+        --bg-page: #121619;
+        --text-body: #e2e8f0;
+        --text-white: #f8fafc;
+    }
+
+    .subtitle-bar {
+        background-color: #1565C0;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
