@@ -77,4 +77,9 @@ p::first-letter {
     font-size: 15px;
     padding: 6px 14px;
     margin: 16px 0;
+    transition: transform 0.25s ease;
+}
+
+.subtitle-bar:hover {
+    transform: translateX(4px);
 }
