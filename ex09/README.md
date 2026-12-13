@@ -2,15 +2,17 @@
 
 ## Mô tả bài tập
 
-Trang web giới thiệu Hồ sơ cá nhân trực tuyến (CV Online) bố cục 2 cột hiện đại, xây dựng bằng HTML5 ngữ nghĩa (`<main>`, `<article>`, `<aside>`, `<header>`, `<section>`, `<nav>`) và CSS3 thuần
+Trang web giới thiệu Hồ sơ cá nhân trực tuyến (CV Online) bố cục 2 cột hiện đại, xây dựng bằng HTML5 ngữ nghĩa (`<main>`, `<article>`, `<aside>`, `<header>`, `<section>`, `<nav>`, `<footer>`) và CSS3 thuần
 
 - **Khung thẻ CV:** Rộng tối đa `860px`, bo góc `12px`, chia lưới 2 cột bằng CSS Grid (`280px 1fr`), tự động xếp dọc 1 cột trên màn hình dưới `768px`.
 
+- **Chân trang:** Hiển thị copyright và ngày cập nhật cuối cùng.
+
 - **Cột thông tin trái:** Nền xanh chuyển sắc (`linear-gradient(180deg, #1565C0, #0d3f7a)`), ảnh đại diện chữ viết tắt `NA` hình tròn (`110px × 110px`, `border-radius: 50%`) vẽ hoàn toàn bằng Flexbox + CSS, họ tên, chức danh và danh sách liên hệ.
 
-- **Cột nội dung phải:** Nền trắng sạch sẽ, phân chia 4 mục (*Giới thiệu*, *Kỹ năng*, *Học vấn*, *Liên kết*) với tiêu đề gạch chân thanh lịch và 5 thẻ kỹ năng dạng viên thuốc (`border-radius: 999px`).
+- **Cột nội dung phải:** Nền trắng sạch sẽ, phân chia 4 mục (*Giới thiệu*, *Kỹ năng*, *Học vấn*, *Liên kết*) với tiêu đề `<h2>` gạch chân thanh lịch và 5 thẻ kỹ năng dạng viên thuốc (`HTML5`, `CSS3`, `JavaScript`, `Bootstrap`, `Git`).
 
-- **Tối ưu giao diện:** Quản lý hệ thống màu tập trung qua biến CSS `:root` và hỗ trợ chế độ nền tối (`prefers-color-scheme: dark`).
+- **Tối ưu giao diện & trợ năng:** Quản lý hệ thống màu tập trung qua biến CSS `:root`, hỗ trợ chế độ nền tối (`prefers-color-scheme: dark`) và đầy đủ thuộc tính `role`, `aria-hidden` cho trình đọc màn hình.
 
 ## Hướng dẫn thực hiện
 
@@ -21,7 +23,7 @@ Trang web giới thiệu Hồ sơ cá nhân trực tuyến (CV Online) bố cụ
    cd cse122-2551261042
    ```
 
-2. Mở thư mục `ex01` bằng VS Code hoặc các trình soạn thảo tương thích.
+2. Mở thư mục `ex09` bằng VS Code hoặc các trình soạn thảo tương thích.
 3. Mở tệp `index.html` trong trình duyệt để xem kết quả.
 
 ## Ảnh chụp kết quả
