@@ -192,6 +192,12 @@ main {
     color: var(--primary-dark);
 }
 
+.chan-trang {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-footer);
+}
+
 @media (max-width: 768px) {
     body {
         padding: 12px;
