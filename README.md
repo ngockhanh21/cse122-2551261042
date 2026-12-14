@@ -89,4 +89,4 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 - Mã sinh viên: 2551261042
 - Lớp: 67TTNT1
 - Trường: Đại học Thủy Lợi
-- Email: [khanhngocbui.ai@gmail.com](khanhngocbui.ai@gmail.com)
+- Email: [khanhngocbui.ai@gmail.com](mailto:khanhngocbui.ai@gmail.com)
