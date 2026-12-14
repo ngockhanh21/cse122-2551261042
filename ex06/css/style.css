@@ -90,3 +90,9 @@ tbody tr:hover {
 .col-name {
     text-align: left;
 }
+
+@media (max-width: 600px) {
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+}
