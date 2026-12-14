@@ -94,5 +94,10 @@ tbody tr:hover {
 @media (max-width: 600px) {
     .content-layout {
         grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .image-column img {
+        max-width: 220px;
+        margin: 0 auto;
     }
 }
