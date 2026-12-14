@@ -15,10 +15,10 @@
 
 body {
     font-family: "Times New Roman", Times, serif;
-    background-color: #FAF3E0;
+    background-color: var(--bg-page);
     margin: 0;
     padding: 24px;
-    color: #222222;
+    color: var(--text-main);
 }
 
 .page-container {
@@ -28,7 +28,7 @@ body {
 }
 
 h1 {
-    color: #E65100;
+    color: var(--primary);
     font-size: 26px;
     text-align: center;
     margin: 0 0 24px;
@@ -49,29 +49,29 @@ h1 {
 
 table {
     width: 100%;
-    background-color: #FFFFFF;
+    background-color: var(--bg-table);
     border-collapse: collapse;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 20px var(--shadow-table);
 }
 
 thead th {
-    background-color: #E65100;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--text-header);
     font-weight: bold;
     padding: 9px 12px;
 }
 
 tbody td {
     padding: 8px 12px;
-    border-bottom: 1px solid #E0D6C2;
+    border-bottom: 1px solid var(--border-row);
 }
 
 tbody tr:nth-child(odd) {
-    background-color: #FFFFFF;
+    background-color: var(--bg-table);
 }
 
 tbody tr:nth-child(even) {
-    background-color: #FDF8EF;
+    background-color: var(--row-even);
 }
 
 .col-index {
