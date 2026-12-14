@@ -101,6 +101,19 @@ h1 {
 }
 
 @media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .page-container {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
     .two-column-layout {
         grid-template-columns: 1fr;
         gap: 16px;
