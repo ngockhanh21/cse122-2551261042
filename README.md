@@ -65,6 +65,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   └── images/
 ├── ex04/
 │   ├── index.html
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
 │   └── images/
