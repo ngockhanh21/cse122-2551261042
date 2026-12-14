@@ -103,5 +103,11 @@ h1 {
 @media (max-width: 600px) {
     .two-column-layout {
         grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .left-column img {
+        max-width: 220px;
+        margin: 0 auto;
     }
 }
