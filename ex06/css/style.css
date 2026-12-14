@@ -1,3 +1,14 @@
+:root {
+    --primary: #E65100;
+    --bg-page: #FAF3E0;
+    --bg-table: #FFFFFF;
+    --row-even: #FDF8EF;
+    --border-row: #E0D6C2;
+    --text-main: #222222;
+    --text-header: #FFFFFF;
+    --shadow-table: rgba(0, 0, 0, 0.08);
+}
+
 * {
     box-sizing: border-box;
 }
