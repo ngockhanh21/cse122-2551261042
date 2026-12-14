@@ -76,3 +76,26 @@ h1 {
     font-size: 15px;
     margin: 14px 0 0;
 }
+
+.info-section {
+    margin-bottom: 18px;
+}
+
+.list-square,
+.list-circle {
+    line-height: 1.9;
+    margin: 0;
+    padding-left: 24px;
+}
+
+.list-square {
+    list-style-type: square;
+}
+
+.list-circle {
+    list-style-type: circle;
+}
+
+.copyright p {
+    margin: 0;
+}
