@@ -74,6 +74,14 @@ tbody tr:nth-child(even) {
     background-color: var(--row-even);
 }
 
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #f9eedc;
+}
+
 .col-index {
     width: 60px;
     text-align: center;
