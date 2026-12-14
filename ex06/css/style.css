@@ -92,10 +92,24 @@ tbody tr:hover {
 }
 
 @media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .page-container {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
     .content-layout {
         grid-template-columns: 1fr;
         gap: 16px;
     }
+
     .image-column img {
         max-width: 220px;
         margin: 0 auto;
