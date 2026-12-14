@@ -1,3 +1,12 @@
+:root {
+    --primary: #C2185B;
+    --pink-bg: #FFC0CB;
+    --link: #0000EE;
+    --bg-page: #f4f4f4;
+    --text-main: #222222;
+    --text-badge: #000000;
+}
+
 * {
     box-sizing: border-box;
 }
