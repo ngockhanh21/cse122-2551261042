@@ -7,6 +7,17 @@
     --text-badge: #000000;
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #f472b6;
+        --pink-bg: #831843;
+        --link: #93c5fd;
+        --bg-page: #121212;
+        --text-main: #f3f4f6;
+        --text-badge: #fce7f3;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
