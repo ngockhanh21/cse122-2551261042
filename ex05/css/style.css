@@ -10,7 +10,7 @@ body {
     color: #222222;
 }
 
-.khung-trang {
+.page-container {
     max-width: 780px;
     margin: 0 auto;
     padding: 20px;
@@ -23,20 +23,20 @@ h1 {
     margin: 0 0 22px;
 }
 
-.bo-cuc-2-cot {
+.two-column-layout {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
     align-items: start;
 }
 
-.cot-trai img {
+.left-column img {
     width: 100%;
     height: auto;
     display: block;
 }
 
-.nhan-muc {
+.section-badge {
     background-color: #FFC0CB;
     color: #000000;
     font-weight: bold;
@@ -46,21 +46,21 @@ h1 {
     margin: 0 0 8px;
 }
 
-.ds-vuong {
+.list-square {
     line-height: 1.9;
     list-style-type: square;
     margin: 0 0 18px;
     padding-left: 24px;
 }
 
-.ds-tron {
+.list-circle {
     line-height: 1.9;
     list-style-type: circle;
     margin: 0 0 18px;
     padding-left: 24px;
 }
 
-.ban-quyen {
+.copyright {
     color: #0000EE;
     text-decoration: underline;
     text-align: center;
