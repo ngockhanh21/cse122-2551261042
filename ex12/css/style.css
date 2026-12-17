@@ -77,3 +77,11 @@ body {
     font-weight: bold;
     color: var(--color-blue);
 }
+
+.greeting {
+    color: var(--color-red);
+    font-size: 17px;
+    font-style: italic;
+    font-weight: 600;
+    margin: 16px 0;
+}
