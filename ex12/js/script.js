@@ -21,3 +21,24 @@ function updateGreeting() {
         greetingText.textContent = "Chào buổi tối!";
     }
 }
+
+function isValidDate(day, month, year) {
+    if (
+        !Number.isInteger(day) ||
+        !Number.isInteger(month) ||
+        !Number.isInteger(year)
+    ) {
+        return false;
+    }
+
+    if (year < 1900 || year > 2100 || month < 1 || month > 12 || day < 1 || day > 31) {
+        return false;
+    }
+
+    const candidate = new Date(year, month - 1, day);
+    return (
+        candidate.getFullYear() === year &&
+        candidate.getMonth() === month - 1 &&
+        candidate.getDate() === day
+    );
+}
