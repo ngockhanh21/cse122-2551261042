@@ -96,6 +96,12 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   ├── css/
 │   │   └── style.css
 │   └── images/
+├── ex10/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
 ```
 
 ## Liên hệ
