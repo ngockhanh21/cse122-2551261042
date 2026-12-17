@@ -72,3 +72,10 @@ calendarForm.addEventListener("submit", function (event) {
     errorMessage.textContent = "";
     renderCalendar(day, month, year);
 });
+
+updateGreeting();
+renderCalendar(
+    Number(inputDay.value),
+    Number(inputMonth.value),
+    Number(inputYear.value)
+);
