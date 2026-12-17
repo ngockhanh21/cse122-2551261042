@@ -1,0 +1,28 @@
+:root {
+    --color-red: #c62828;
+    --color-blue: #1565C0;
+    --color-blue-hover: #0d47a1;
+    --bg-app: rgba(255, 255, 255, 0.94);
+    --bg-leaf: #FFFFFF;
+    --bg-input: #FFFFFF;
+    --border-leaf: #cccccc;
+    --border-input: #94a3b8;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --shadow-app: rgba(0, 0, 0, 0.18);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
