@@ -137,3 +137,31 @@ main {
     color: var(--text-main);
     cursor: pointer;
 }
+
+.button-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.btn {
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: bold;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-submit {
+    background-color: var(--primary);
+    color: #FFFFFF;
+}
+
+.btn-reset {
+    background-color: var(--btn-reset-bg);
+    color: var(--text-main);
+}
