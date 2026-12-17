@@ -42,6 +42,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 06 | [ex06](ex06/) | Bảng danh sách "Các món ngon Hà Nội" |
 | Bài 09 | [ex09](ex09/) | Trang Hồ sơ cá nhân trực tuyến |
 | Bài 10 | [ex10](ex10/) | Trang Biểu mẫu liên hệ khách hàng |
+| Bài 11 | [ex11](ex11/) | Thư viện ảnh danh thắng Việt Nam |
 
 ## Cấu trúc thư mục
 
