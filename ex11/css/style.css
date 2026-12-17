@@ -49,3 +49,12 @@ body {
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
+
+.photo-card {
+    margin: 0;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px var(--shadow-card);
+}
