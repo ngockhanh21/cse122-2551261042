@@ -56,3 +56,19 @@ function renderCalendar(day, month, year) {
     calDay.textContent = String(day).padStart(2, "0");
     calWeekday.textContent = weekdayLabel.charAt(0).toUpperCase() + weekdayLabel.slice(1);
 }
+
+calendarForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const day = Number(inputDay.value);
+    const month = Number(inputMonth.value);
+    const year = Number(inputYear.value);
+
+    if (!isValidDate(day, month, year)) {
+        errorMessage.textContent = "Ngày, tháng hoặc năm không hợp lệ. Vui lòng kiểm tra lại.";
+        return;
+    }
+
+    errorMessage.textContent = "";
+    renderCalendar(day, month, year);
+});
