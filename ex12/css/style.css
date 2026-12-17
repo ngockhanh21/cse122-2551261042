@@ -70,6 +70,14 @@ body {
     text-align: center;
 }
 
+.calendar-leaf {
+    background-color: var(--bg-leaf);
+    border: 1px solid var(--border-leaf);
+    border-radius: 6px;
+    padding: 18px 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
 .cal-year {
     font-size: 14px;
     font-weight: bold;
