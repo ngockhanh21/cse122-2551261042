@@ -25,3 +25,21 @@ body {
     max-width: 1000px;
     margin: 0 auto;
 }
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.gallery-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.gallery-header p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
