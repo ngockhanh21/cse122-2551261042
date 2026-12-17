@@ -100,3 +100,10 @@ body {
     color: var(--text-primary);
     line-height: 1.4;
 }
+
+.page-footer {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
