@@ -177,3 +177,9 @@ main {
 .btn:active {
     transform: translateY(1px);
 }
+
+.page-footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-footer);
+}
