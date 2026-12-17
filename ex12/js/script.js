@@ -42,3 +42,17 @@ function isValidDate(day, month, year) {
         candidate.getDate() === day
     );
 }
+
+const weekdayFormatter = new Intl.DateTimeFormat("vi-VN", {
+    weekday: "long"
+});
+
+function renderCalendar(day, month, year) {
+    const selectedDate = new Date(year, month - 1, day);
+    const weekdayLabel = weekdayFormatter.format(selectedDate);
+
+    calYear.textContent = year;
+    calMonth.textContent = `Tháng ${month}`;
+    calDay.textContent = String(day).padStart(2, "0");
+    calWeekday.textContent = weekdayLabel.charAt(0).toUpperCase() + weekdayLabel.slice(1);
+}
