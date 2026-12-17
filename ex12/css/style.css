@@ -118,11 +118,11 @@ body {
 .calendar-form {
     border: 2px solid var(--color-blue);
     border-radius: 8px;
-    padding: 12px 10px;
+    padding: 14px 16px;
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 10px;
+    justify-content: space-between;
+    gap: 12px;
     background-color: var(--bg-leaf);
 }
 
@@ -134,9 +134,10 @@ body {
 }
 
 .field-group label {
-    font-size: 12.5px;
-    font-weight: bold;
-    color: var(--color-blue);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    color: var(--text-main);
 }
 
 .field-group input {
