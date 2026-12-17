@@ -49,3 +49,31 @@ body {
     box-shadow: 0 10px 28px var(--shadow-app);
     text-align: center;
 }
+
+.cal-year {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-red);
+    margin-bottom: 4px;
+}
+
+.cal-month {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--color-blue);
+    margin-bottom: 6px;
+}
+
+.cal-day {
+    font-size: 52px;
+    font-weight: bold;
+    color: var(--color-red);
+    line-height: 1.05;
+    margin-bottom: 6px;
+}
+
+.cal-weekday {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--color-blue);
+}
