@@ -93,11 +93,10 @@ body {
     margin-bottom: 6px;
 }
 
-.cal-day {
-    font-size: 52px;
+.cal-month {
+    font-size: 18px;
     font-weight: bold;
-    color: var(--color-red);
-    line-height: 1.05;
+    color: var(--color-blue);
     margin-bottom: 6px;
 }
 
