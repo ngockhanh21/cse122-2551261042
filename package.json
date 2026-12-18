@@ -1,0 +1,10 @@
+{
+  "name": "cse122-2551261042",
+  "version": "1.0.0",
+  "description": "Bài tập môn Phát triển ứng dụng web cơ bản (CSE122) - Bùi Ngọc Khánh (2551261042)",
+  "scripts": {
+    "start": "npx live-server --open=ex12/index.html"
+  },
+  "author": "Bùi Ngọc Khánh <khanhngocbui.ai@gmail.com>",
+  "license": "MIT"
+}
