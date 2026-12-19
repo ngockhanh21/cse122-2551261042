@@ -108,6 +108,8 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   ├── README.md
 │   ├── css/
 │   │   └── style.css
+|   |── js/
+|   |   └── script.js
 │   └── images/
 ```
 
