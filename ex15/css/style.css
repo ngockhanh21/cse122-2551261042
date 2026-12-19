@@ -57,3 +57,30 @@ body {
     padding: 18px;
     box-shadow: 0 20px 50px var(--shadow-calc);
 }
+
+.display {
+    background-color: var(--bg-display);
+    color: var(--text-display);
+    font-family: "Courier New", Courier, monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    min-height: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-wrap: anywhere;
+}
+
+.expression {
+    font-size: 15px;
+    color: var(--text-expr);
+    min-height: 20px;
+}
+
+.result {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.15;
+}
