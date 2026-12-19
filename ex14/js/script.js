@@ -12,5 +12,19 @@ const wonders = [
         image: "images/2-son-doong.jpg",
         alt: "Khối thạch nhũ và thảm thực vật bên trong Hang Sơn Đoòng",
         description: "Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình."
+    },
+    {
+        id: 3,
+        name: "Thác Bản Giốc",
+        image: "images/3-thac-ban-gioc.jpg",
+        alt: "Dòng nước trắng xóa đổ xuống tại Thác Bản Giốc",
+        description: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng."
+    },
+    {
+        id: 4,
+        name: "Fansipan",
+        image: "images/4-fansipan.jpg",
+        alt: "Biển mây bồng bềnh nhìn từ đỉnh núi Fansipan",
+        description: "“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai."
     }
 ];
