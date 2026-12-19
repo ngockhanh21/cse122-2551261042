@@ -52,7 +52,9 @@ function createWonderCard(wonder) {
     img.alt = wonder.alt;
     img.width = 320;
     img.height = 150;
-    img.loading = "lazy";
+   if (wonder.id > 3) {
+        img.loading = "lazy";
+    }
 
     const body = document.createElement("div");
     body.className = "card-body";
