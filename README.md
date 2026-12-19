@@ -111,6 +111,14 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 |   |── js/
 |   |   └── script.js
 │   └── images/
+├── ex13/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
 ```
 
 ## Liên hệ
