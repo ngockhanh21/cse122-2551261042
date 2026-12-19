@@ -48,3 +48,9 @@ function toggleColons() {
         colon.classList.toggle("colon-hidden", !isColonVisible);
     });
 }
+
+updateClock();
+setInterval(function () {
+    updateClock();
+    toggleColons();
+}, 1000);
