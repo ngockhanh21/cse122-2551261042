@@ -41,3 +41,15 @@ body {
     align-items: center;
     gap: 20px;
 }
+
+.clock-display {
+    width: 100%;
+    background-color: var(--bg-clock);
+    border-radius: 12px;
+    padding: 20px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 10px 24px var(--shadow-clock);
+}
