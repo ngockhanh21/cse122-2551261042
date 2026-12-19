@@ -41,3 +41,10 @@ function updateClock() {
 
     updateGreeting(hours);
 }
+
+function toggleColons() {
+    isColonVisible = !isColonVisible;
+    colons.forEach(function (colon) {
+        colon.classList.toggle("colon-hidden", !isColonVisible);
+    });
+}
