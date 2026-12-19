@@ -44,6 +44,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 10 | [ex10](ex10/) | Trang Biểu mẫu liên hệ khách hàng |
 | Bài 11 | [ex11](ex11/) | Thư viện ảnh danh thắng Việt Nam |
 | Bài 12 | [ex12](ex12/) | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm |
+| Bài 13 | [ex13](ex13/) | Đồng hồ số điện tử thời gian thực |
 
 ## Cấu trúc thư mục
 
