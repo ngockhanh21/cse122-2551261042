@@ -8,19 +8,19 @@
     --text-main: #222222;
     --text-muted: #4b5563;
     --shadow-card: rgba(0, 0, 0, 0.06);
+    --shadow-hover: rgba(46, 125, 50, 0.14);
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --primary: #2E7D32;
         --primary-dark: #86efac;
-        --accent-yellow: #FFEB3B;
         --border-soft: #334155;
         --bg-page: #0f172a;
         --bg-card: #1e293b;
         --text-main: #f1f5f9;
         --text-muted: #cbd5e1;
         --shadow-card: rgba(0, 0, 0, 0.45);
+        --shadow-hover: rgba(0, 0, 0, 0.55);
     }
 }
 
