@@ -114,3 +114,35 @@ body {
     outline: 2px solid #93c5fd;
     outline-offset: 2px;
 }
+
+.btn-number {
+    background-color: var(--btn-num);
+}
+
+.btn-number:hover {
+    background-color: var(--btn-num-hover);
+}
+
+.btn-operator {
+    background-color: var(--btn-op);
+}
+
+.btn-operator:hover {
+    background-color: var(--btn-op-hover);
+}
+
+.btn-clear {
+    background-color: var(--btn-clear);
+}
+
+.btn-clear:hover {
+    background-color: var(--btn-clear-hover);
+}
+
+.btn-equal {
+    background-color: var(--btn-equal);
+}
+
+.btn-equal:hover {
+    background-color: var(--btn-equal-hover);
+}
