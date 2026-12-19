@@ -68,3 +68,7 @@ body {
     display: block;
     transition: opacity 0.2s ease;
 }
+
+.colon-hidden {
+    opacity: 0.2;
+}
