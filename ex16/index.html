@@ -14,6 +14,19 @@
                 <h1>Danh sách việc cần làm</h1>
                 <p id="app-desc">Thêm việc mới, đánh dấu hoàn thành hoặc xoá &mdash; tất cả bằng JavaScript.</p>
             </header>
+
+            <form class="todo-form" id="todo-form" aria-describedby="app-desc">
+                <label for="todo-input" class="sr-only">Nhập công việc mới</label>
+                <input
+                    type="text"
+                    id="todo-input"
+                    class="todo-input"
+                    placeholder="Hoàn thành bài tập Lập trình Web"
+                    aria-required="true"
+                    autocomplete="off"
+                >
+                <button type="submit" class="btn-add">Thêm</button>
+            </form>
         </article>
     </main>
 
