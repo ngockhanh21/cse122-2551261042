@@ -89,7 +89,7 @@ body {
 
 .wonder-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 18px rgba(46, 125, 50, 0.14);
+    box-shadow: 0 8px 18px var(--shadow-hover);
 }
 
 .wonder-card img {
