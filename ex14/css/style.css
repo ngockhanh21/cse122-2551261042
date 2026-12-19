@@ -85,3 +85,35 @@ body {
     display: block;
     border-bottom: 3px solid var(--primary);
 }
+
+.card-body {
+    padding: 12px 14px 14px;
+}
+
+.card-body h2 {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--primary-dark);
+    margin-bottom: 6px;
+}
+
+.card-body p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.noscript-note {
+    text-align: center;
+    padding: 20px;
+    color: var(--primary-dark);
+    font-weight: bold;
+}
+
+.page-footer {
+    text-align: center;
+    padding: 12px 24px 16px;
+    border-top: 1px solid var(--border-soft);
+    font-size: 13px;
+    color: var(--text-muted);
+}
