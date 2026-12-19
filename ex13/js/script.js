@@ -23,3 +23,21 @@ function updateGreeting(hour) {
         greetingText.textContent = "Chào buổi tối";
     }
 }
+
+let isColonVisible = true;
+
+function updateClock() {
+    const now = new Date();
+    const hours = now.getHours();
+    const minutes = now.getMinutes();
+    const seconds = now.getSeconds();
+
+    setDigitImage(h1Img, Math.floor(hours / 10));
+    setDigitImage(h2Img, hours % 10);
+    setDigitImage(m1Img, Math.floor(minutes / 10));
+    setDigitImage(m2Img, minutes % 10);
+    setDigitImage(s1Img, Math.floor(seconds / 10));
+    setDigitImage(s2Img, seconds % 10);
+
+    updateGreeting(hours);
+}
