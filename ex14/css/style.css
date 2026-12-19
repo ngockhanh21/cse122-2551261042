@@ -55,3 +55,10 @@ body {
     border-bottom: 1px solid var(--border-soft);
     text-align: center;
 }
+
+.wonders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
