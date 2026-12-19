@@ -84,3 +84,13 @@ body {
     font-weight: bold;
     line-height: 1.15;
 }
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.span-two {
+    grid-column: span 2;
+}
