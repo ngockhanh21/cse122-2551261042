@@ -7,3 +7,9 @@ const s2Img = document.getElementById("s2");
 
 const colons = document.querySelectorAll(".colon");
 const greetingText = document.getElementById("greeting-text");
+
+function setDigitImage(imgElement, digit) {
+    const fileName = String(digit).padStart(2, "0");
+    imgElement.src = `images/${fileName}.gif`;
+    imgElement.alt = String(digit);
+}
