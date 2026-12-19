@@ -15,6 +15,20 @@
                     <h1 id="form-title">Đăng ký tài khoản</h1>
                     <p class="form-subtitle">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
                 </header>
+
+                <div class="form-group">
+                    <label for="full-name">Họ và tên</label>
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="fullName"
+                        placeholder="Nhập họ và tên của bạn"
+                        aria-required="true"
+                        aria-describedby="full-name-feedback"
+                        autocomplete="name"
+                    >
+                    <p class="feedback" id="full-name-feedback" aria-live="polite"></p>
+                </div>
             </form>
         </main>
     </div>
