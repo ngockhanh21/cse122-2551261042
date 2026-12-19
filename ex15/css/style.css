@@ -146,3 +146,25 @@ body {
 .btn-equal:hover {
     background-color: var(--btn-equal-hover);
 }
+
+.app-footer {
+    font-size: 12.5px;
+    color: var(--text-footer);
+    text-align: center;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .btn {
+        height: 48px;
+        font-size: 17px;
+    }
+
+    .result {
+        font-size: 28px;
+    }
+}
