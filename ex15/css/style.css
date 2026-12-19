@@ -94,3 +94,23 @@ body {
 .span-two {
     grid-column: span 2;
 }
+
+.btn {
+    height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: var(--text-btn);
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
