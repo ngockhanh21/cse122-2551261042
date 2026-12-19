@@ -13,3 +13,13 @@ function setDigitImage(imgElement, digit) {
     imgElement.src = `images/${fileName}.gif`;
     imgElement.alt = String(digit);
 }
+
+function updateGreeting(hour) {
+    if (hour < 12) {
+        greetingText.textContent = "Chào buổi sáng";
+    } else if (hour < 18) {
+        greetingText.textContent = "Chào buổi chiều";
+    } else {
+        greetingText.textContent = "Chào buổi tối";
+    }
+}
