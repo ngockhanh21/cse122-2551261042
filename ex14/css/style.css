@@ -15,3 +15,21 @@
     margin: 0;
     padding: 0;
 }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.5;
+    padding: 20px 16px;
+}
+
+.page-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px var(--shadow-card);
+}
