@@ -10,6 +10,20 @@
     --shadow-card: rgba(0, 0, 0, 0.06);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #2E7D32;
+        --primary-dark: #86efac;
+        --accent-yellow: #FFEB3B;
+        --border-soft: #334155;
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-main: #f1f5f9;
+        --text-muted: #cbd5e1;
+        --shadow-card: rgba(0, 0, 0, 0.45);
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
