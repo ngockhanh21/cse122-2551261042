@@ -70,3 +70,16 @@ function createWonderCard(wonder) {
 
     return article;
 }
+
+function renderWonders(list) {
+    const gridContainer = document.getElementById("wonders-grid");
+    if (!gridContainer) return;
+
+    const fragment = document.createDocumentFragment();
+    list.forEach(function (wonder) {
+        fragment.appendChild(createWonderCard(wonder));
+    });
+
+    gridContainer.innerHTML = "";
+    gridContainer.appendChild(fragment);
+}
