@@ -42,3 +42,31 @@ const wonders = [
         description: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới."
     }
 ];
+
+function createWonderCard(wonder) {
+    const article = document.createElement("article");
+    article.className = "wonder-card";
+
+    const img = document.createElement("img");
+    img.src = wonder.image;
+    img.alt = wonder.alt;
+    img.width = 320;
+    img.height = 150;
+    img.loading = "lazy";
+
+    const body = document.createElement("div");
+    body.className = "card-body";
+
+    const title = document.createElement("h2");
+    title.textContent = `${wonder.id}. ${wonder.name}`;
+
+    const desc = document.createElement("p");
+    desc.textContent = wonder.description;
+
+    body.appendChild(title);
+    body.appendChild(desc);
+    article.appendChild(img);
+    article.appendChild(body);
+
+    return article;
+}
