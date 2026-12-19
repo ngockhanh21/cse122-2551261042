@@ -83,3 +83,7 @@ function renderWonders(list) {
     gridContainer.innerHTML = "";
     gridContainer.appendChild(fragment);
 }
+
+document.addEventListener("DOMContentLoaded", function () {
+    renderWonders(wonders);
+});
