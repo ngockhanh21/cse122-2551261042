@@ -26,5 +26,19 @@ const wonders = [
         image: "images/4-fansipan.jpg",
         alt: "Biển mây bồng bềnh nhìn từ đỉnh núi Fansipan",
         description: "“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai."
+    },
+    {
+        id: 5,
+        name: "Đồng bằng sông Cửu Long",
+        image: "images/5-mekong.jpg",
+        alt: "Cảnh sinh hoạt giao thương trên sông nước Đồng bằng sông Cửu Long",
+        description: "Vựa lúa, miệt vườn sông nước trù phú miền Nam."
+    },
+    {
+        id: 6,
+        name: "Động Phong Nha",
+        image: "images/6-phong-nha.jpg",
+        alt: "Hệ thống thạch nhũ lung linh ánh đèn trong Động Phong Nha",
+        description: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới."
     }
 ];
