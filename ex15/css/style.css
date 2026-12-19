@@ -17,6 +17,15 @@
     --shadow-calc: rgba(0, 0, 0, 0.5);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0b1120;
+        --bg-calc: #111827;
+        --bg-display: #022c22;
+        --text-display: #4ade80;
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
