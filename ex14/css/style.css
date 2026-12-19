@@ -1,0 +1,17 @@
+:root {
+    --primary: #2E7D32;
+    --primary-dark: #1b5e20;
+    --accent-yellow: #FFEB3B;
+    --border-soft: #e0e6df;
+    --bg-page: #f5f7f4;
+    --bg-card: #FFFFFF;
+    --text-main: #222222;
+    --text-muted: #4b5563;
+    --shadow-card: rgba(0, 0, 0, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
