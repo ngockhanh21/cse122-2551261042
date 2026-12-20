@@ -1,0 +1,24 @@
+:root {
+    --bg-page: #fff7ed;
+    --bg-card: #FFFFFF;
+    --border-card: #fed7aa;
+    --primary: #c2410c;
+    --primary-hover: #9a3412;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --text-white: #FFFFFF;
+    --border-input: #d1d5db;
+    --bg-input: #FFFFFF;
+    --color-ok: #16a34a;
+    --bg-ok: #FFFFFF;
+    --color-error: #dc2626;
+    --bg-error: #fef2f2;
+    --shadow-card: rgba(194, 65, 12, 0.08);
+    --focus-ring: rgba(194, 65, 12, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
