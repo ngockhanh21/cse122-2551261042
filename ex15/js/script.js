@@ -84,3 +84,21 @@ function calculateResult() {
         justCalculated = true;
     }
 }
+
+keypad.addEventListener("click", function (event) {
+    const button = event.target.closest("button");
+    if (!button) return;
+
+    const action = button.dataset.action;
+    const value = button.dataset.value;
+
+    if (action === "clear") {
+        clearAll();
+    } else if (action === "paren") {
+        appendParenthesis();
+    } else if (action === "equals") {
+        calculateResult();
+    } else if (value !== undefined) {
+        appendValue(value);
+    }
+});
