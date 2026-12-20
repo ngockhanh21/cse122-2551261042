@@ -18,6 +18,23 @@
     --focus-ring: rgba(109, 40, 217, 0.25);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --bg-input: #0f172a;
+        --border-dashed: #334155;
+        --border-input: #475569;
+        --text-main: #f1f5f9;
+        --text-done: #64748b;
+        --text-muted: #94a3b8;
+        --btn-del-bg: rgba(185, 28, 28, 0.25);
+        --btn-del-hover: rgba(185, 28, 28, 0.4);
+        --btn-del-text: #fca5a5;
+        --shadow-card: rgba(0, 0, 0, 0.45);
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
