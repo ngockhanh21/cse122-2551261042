@@ -28,3 +28,26 @@ function appendParenthesis() {
     }
     updateDisplay();
 }
+
+function evaluateExpression(expr) {
+    const normalized = expr
+        .replace(/×/g, "*")
+        .replace(/÷/g, "/")
+        .replace(/−/g, "-")
+        .replace(/\s+/g, "");
+
+    if (!normalized) return "0";
+
+    if (!/^[0-9+\-*/%.()]+$/.test(normalized)) {
+        throw new Error("Biểu thức không hợp lệ");
+    }
+
+    const compute = new Function(`"use strict"; return (${normalized});`);
+    const value = compute();
+
+    if (typeof value !== "number" || !Number.isFinite(value)) {
+        throw new Error("Không thể chia cho 0");
+    }
+
+    return String(Number(value.toFixed(10)));
+}
