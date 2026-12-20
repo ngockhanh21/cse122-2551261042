@@ -127,3 +127,55 @@ body {
     outline: 2px solid var(--primary);
     outline-offset: 2px;
 }
+
+.todo-list {
+    list-style: none;
+    padding: 0 24px;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--border-dashed);
+}
+
+.todo-toggle {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    text-align: left;
+    color: var(--text-main);
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.todo-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.checkbox-box {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    border: 2px solid var(--primary);
+    border-radius: 5px;
+    background-color: transparent;
+    transition: background-color 0.2s ease;
+}
+
+.todo-item.done .checkbox-box {
+    background-color: var(--primary);
+}
+
+.todo-item.done .todo-text {
+    text-decoration: line-through;
+    color: var(--text-done);
+}
