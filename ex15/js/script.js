@@ -51,3 +51,36 @@ function evaluateExpression(expr) {
 
     return String(Number(value.toFixed(10)));
 }
+
+function appendValue(value) {
+    const isOperator = ["+", "−", "×", "÷", "%"].includes(value);
+
+    if (justCalculated) {
+        currentExpression = isOperator ? resultEl.textContent : "";
+        justCalculated = false;
+    }
+
+    if (isOperator) {
+        currentExpression += ` ${value} `;
+    } else {
+        currentExpression += value;
+    }
+    updateDisplay();
+}
+
+function clearAll() {
+    currentExpression = "";
+    justCalculated = false;
+    updateDisplay("0");
+}
+
+function calculateResult() {
+    try {
+        const answer = evaluateExpression(currentExpression);
+        updateDisplay(answer);
+        justCalculated = true;
+    } catch (error) {
+        resultEl.textContent = "Lỗi";
+        justCalculated = true;
+    }
+}
