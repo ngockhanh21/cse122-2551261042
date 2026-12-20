@@ -102,3 +102,33 @@ keypad.addEventListener("click", function (event) {
         appendValue(value);
     }
 });
+
+document.addEventListener("keydown", function (event) {
+    const key = event.key;
+
+    if (/^[0-9.]$/.test(key)) {
+        appendValue(key);
+    } else if (key === "+") {
+        appendValue("+");
+    } else if (key === "-") {
+        appendValue("−");
+    } else if (key === "*") {
+        appendValue("×");
+    } else if (key === "/") {
+        event.preventDefault();
+        appendValue("÷");
+    } else if (key === "%") {
+        appendValue("%");
+    } else if (key === "(" || key === ")") {
+        currentExpression += key;
+        updateDisplay();
+    } else if (key === "Enter" || key === "=") {
+        event.preventDefault();
+        calculateResult();
+    } else if (key === "Backspace") {
+        currentExpression = currentExpression.trimEnd().slice(0, -1);
+        updateDisplay();
+    } else if (key === "Escape" || key.toLowerCase() === "c") {
+        clearAll();
+    }
+});
