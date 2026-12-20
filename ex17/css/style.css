@@ -96,3 +96,28 @@ body {
     border-color: var(--primary);
     box-shadow: 0 0 0 3px var(--focus-ring);
 }
+
+.form-group input.is-invalid {
+    border-color: var(--color-error);
+    background-color: var(--bg-error);
+}
+
+.form-group input.is-valid {
+    border-color: var(--color-ok);
+    background-color: var(--bg-ok);
+}
+
+.feedback {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 6px;
+    min-height: 18px;
+}
+
+.feedback.is-invalid {
+    color: var(--color-error);
+}
+
+.feedback.is-valid {
+    color: var(--color-ok);
+}
