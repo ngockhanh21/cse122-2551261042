@@ -46,6 +46,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 12 | [ex12](ex12/) | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm |
 | Bài 13 | [ex13](ex13/) | Đồng hồ số điện tử thời gian thực |
 | Bài 14 | [ex14](ex14/) | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” |
+| Bài 15 | [ex15](ex15/) | Ứng dụng Máy tính bỏ túi đơn giản — Calculator |
 
 ## Cấu trúc thư mục
 
@@ -122,6 +123,14 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   │   └── script.js
 │   └── images/
 ├── ex14/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+├── ex15/
 │   ├── index.html
 │   ├── README.md
 │   ├── css/
