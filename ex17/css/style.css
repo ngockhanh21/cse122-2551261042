@@ -50,3 +50,20 @@ body {
     padding: 28px 30px;
     box-shadow: 0 12px 30px var(--shadow-card);
 }
+
+.form-header {
+    margin-bottom: 20px;
+}
+
+.form-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
