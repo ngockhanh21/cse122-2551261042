@@ -17,6 +17,21 @@
     --focus-ring: rgba(194, 65, 12, 0.2);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --border-card: #334155;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border-input: #475569;
+        --bg-input: #0f172a;
+        --bg-ok: #0f172a;
+        --bg-error: rgba(220, 38, 38, 0.14);
+        --shadow-card: rgba(0, 0, 0, 0.45);
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
