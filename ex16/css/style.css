@@ -179,3 +179,43 @@ body {
     text-decoration: line-through;
     color: var(--text-done);
 }
+
+.btn-delete {
+    background-color: var(--btn-del-bg);
+    color: var(--btn-del-text);
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13.5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-delete:hover {
+    background-color: var(--btn-del-hover);
+}
+
+.btn-delete:focus-visible {
+    outline: 2px solid var(--btn-del-text);
+    outline-offset: 2px;
+}
+
+.todo-footer {
+    padding: 14px 24px 18px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.noscript-note {
+    text-align: center;
+    padding: 16px 24px;
+    color: var(--btn-del-text);
+    font-weight: bold;
+}
+
+.page-footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+}
