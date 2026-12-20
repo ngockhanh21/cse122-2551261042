@@ -77,3 +77,53 @@ body {
     color: var(--text-header-sub);
     line-height: 1.45;
 }
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--border-dashed);
+}
+
+.todo-input {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 14.5px;
+    color: var(--text-main);
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-input);
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.btn-add {
+    padding: 10px 20px;
+    background-color: var(--primary);
+    color: var(--text-header);
+    font-size: 14.5px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-add:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-add:active {
+    transform: scale(0.97);
+}
+
+.btn-add:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
