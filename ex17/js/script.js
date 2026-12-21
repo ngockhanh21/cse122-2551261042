@@ -89,3 +89,18 @@ passwordInput.addEventListener("input", function () {
     }
 });
 confirmPasswordInput.addEventListener("input", validateConfirmPassword);
+
+registerForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const isNameValid = validateFullName();
+    const isEmailValid = validateEmail();
+    const isPasswordValid = validatePassword();
+    const isConfirmValid = validateConfirmPassword();
+
+    if (isNameValid && isEmailValid && isPasswordValid && isConfirmValid) {
+        formStatus.textContent = "✓ Đăng ký tài khoản thành công!";
+    } else {
+        formStatus.textContent = "";
+    }
+});
