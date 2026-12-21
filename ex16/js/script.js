@@ -100,3 +100,12 @@ function deleteTodo(id) {
 
     renderTodos();
 }
+
+todoForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    addTodo(todoInput.value);
+    todoInput.value = "";
+    todoInput.focus();
+});
+
+renderTodos();
