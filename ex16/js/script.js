@@ -10,3 +10,11 @@ let todos = [
 ];
 
 let nextId = 4;
+
+function updateCounter() {
+    const remaining = todos.filter(function (item) {
+        return !item.done;
+    }).length;
+
+    todoCount.textContent = `Còn ${remaining} việc chưa hoàn thành`;
+}
