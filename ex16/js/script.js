@@ -68,3 +68,35 @@ function renderTodos() {
     todoList.appendChild(fragment);
     updateCounter();
 }
+
+function addTodo(text) {
+    const trimmed = text.trim();
+    if (!trimmed) return;
+
+    todos.push({
+        id: nextId++,
+        text: trimmed,
+        done: false
+    });
+
+    renderTodos();
+}
+
+function toggleTodo(id) {
+    todos = todos.map(function (todo) {
+        if (todo.id === id) {
+            return { ...todo, done: !todo.done };
+        }
+        return todo;
+    });
+
+    renderTodos();
+}
+
+function deleteTodo(id) {
+    todos = todos.filter(function (todo) {
+        return todo.id !== id;
+    });
+
+    renderTodos();
+}
