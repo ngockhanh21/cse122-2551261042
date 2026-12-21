@@ -21,3 +21,35 @@ function setFieldState(inputEl, feedbackEl, isValid, message) {
     feedbackEl.classList.toggle("is-invalid", !isValid);
     feedbackEl.textContent = isValid ? "✓ Hợp lệ" : `✗ ${message}`;
 }
+
+function validateFullName() {
+    const value = fullNameInput.value.trim();
+    if (!value) {
+        setFieldState(fullNameInput, fullNameFeedback, false, "Họ và tên không được để trống");
+        return false;
+    }
+    if (value.length < 2) {
+        setFieldState(fullNameInput, fullNameFeedback, false, "Họ và tên phải có ít nhất 2 ký tự");
+        return false;
+    }
+    setFieldState(fullNameInput, fullNameFeedback, true);
+    return true;
+}
+
+function validateEmail() {
+    const value = emailInput.value.trim();
+    if (!value) {
+        setFieldState(emailInput, emailFeedback, false, "Email không được để trống");
+        return false;
+    }
+    if (!value.includes("@")) {
+        setFieldState(emailInput, emailFeedback, false, "Email không hợp lệ (thiếu ký tự @)");
+        return false;
+    }
+    if (!EMAIL_REGEX.test(value)) {
+        setFieldState(emailInput, emailFeedback, false, "Email không hợp lệ (thiếu tên miền)");
+        return false;
+    }
+    setFieldState(emailInput, emailFeedback, true);
+    return true;
+}
