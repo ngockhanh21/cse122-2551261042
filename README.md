@@ -48,6 +48,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 14 | [ex14](ex14/) | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” |
 | Bài 15 | [ex15](ex15/) | Ứng dụng Máy tính bỏ túi đơn giản — Calculator |
 | Bài 16 | [ex16](ex16/) | Ứng dụng Quản lý danh sách việc cần làm — To-do List |
+| Bài 17 | [ex17](ex17/) | Kiểm tra dữ liệu biểu mẫu bằng JavaScript — Form Validation |
 
 ## Cấu trúc thư mục
 
@@ -140,6 +141,15 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   │   └── script.js
 │   └── images/
 ├── ex16/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── result.png
+├── ex17/
 │   ├── index.html
 │   ├── README.md
 │   ├── css/
