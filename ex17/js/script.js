@@ -79,3 +79,13 @@ function validateConfirmPassword() {
     setFieldState(confirmPasswordInput, confirmPasswordFeedback, true);
     return true;
 }
+
+fullNameInput.addEventListener("input", validateFullName);
+emailInput.addEventListener("input", validateEmail);
+passwordInput.addEventListener("input", function () {
+    validatePassword();
+    if (confirmPasswordInput.value.length > 0) {
+        validateConfirmPassword();
+    }
+});
+confirmPasswordInput.addEventListener("input", validateConfirmPassword);
