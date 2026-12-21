@@ -53,3 +53,29 @@ function validateEmail() {
     setFieldState(emailInput, emailFeedback, true);
     return true;
 }
+
+function validatePassword() {
+    const value = passwordInput.value;
+    if (value.length < 6) {
+        setFieldState(passwordInput, passwordFeedback, false, "Mật khẩu phải có ít nhất 6 ký tự");
+        return false;
+    }
+    setFieldState(passwordInput, passwordFeedback, true);
+    return true;
+}
+
+function validateConfirmPassword() {
+    const confirmValue = confirmPasswordInput.value;
+    const passwordValue = passwordInput.value;
+
+    if (!confirmValue) {
+        setFieldState(confirmPasswordInput, confirmPasswordFeedback, false, "Vui lòng nhập lại mật khẩu");
+        return false;
+    }
+    if (confirmValue !== passwordValue) {
+        setFieldState(confirmPasswordInput, confirmPasswordFeedback, false, "Mật khẩu xác nhận không khớp");
+        return false;
+    }
+    setFieldState(confirmPasswordInput, confirmPasswordFeedback, true);
+    return true;
+}
