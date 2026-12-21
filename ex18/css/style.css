@@ -128,3 +128,18 @@ body {
     margin-bottom: 8px;
     break-inside: avoid;
 }
+
+.page-footer {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-soft);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.page-wrapper :focus-visible {
+    outline: 2px solid var(--accent-orange);
+    outline-offset: 2px;
+}
