@@ -71,3 +71,13 @@ body {
 .article-text p:last-child {
     margin-bottom: 0;
 }
+
+.article-text p:first-of-type::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.85;
+    padding-right: 8px;
+    padding-top: 4px;
+    color: var(--accent-orange);
+}
