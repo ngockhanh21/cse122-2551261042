@@ -1,0 +1,17 @@
+:root {
+    --accent-orange: #E65100;
+    --primary-green: #2E7D32;
+    --bg-aside: #f4fbf4;
+    --bg-page: #fafaf7;
+    --bg-card: #FFFFFF;
+    --border-soft: #e5e7eb;
+    --text-main: #262626;
+    --text-muted: #64748b;
+    --shadow-card: rgba(0, 0, 0, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
