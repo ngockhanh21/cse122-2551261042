@@ -53,3 +53,21 @@ body {
     font-weight: 400;
     margin-top: 2px;
 }
+
+.article-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 24px;
+}
+
+.article-text p {
+    font-size: 16px;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.article-text p:last-child {
+    margin-bottom: 0;
+}
