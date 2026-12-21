@@ -81,3 +81,22 @@ body {
     padding-top: 4px;
     color: var(--accent-orange);
 }
+
+.article-media {
+    width: 100%;
+}
+
+.article-media img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.article-media img:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px var(--shadow-card);
+}
