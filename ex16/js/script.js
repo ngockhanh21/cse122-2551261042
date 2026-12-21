@@ -57,3 +57,14 @@ function createTodoElement(todo) {
 
     return li;
 }
+
+function renderTodos() {
+    const fragment = document.createDocumentFragment();
+    todos.forEach(function (todo) {
+        fragment.appendChild(createTodoElement(todo));
+    });
+
+    todoList.innerHTML = "";
+    todoList.appendChild(fragment);
+    updateCounter();
+}
