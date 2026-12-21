@@ -18,3 +18,42 @@ function updateCounter() {
 
     todoCount.textContent = `Còn ${remaining} việc chưa hoàn thành`;
 }
+
+function createTodoElement(todo) {
+    const li = document.createElement("li");
+    li.className = todo.done ? "todo-item done" : "todo-item";
+
+    const toggleBtn = document.createElement("button");
+    toggleBtn.type = "button";
+    toggleBtn.className = "todo-toggle";
+    toggleBtn.setAttribute("role", "checkbox");
+    toggleBtn.setAttribute("aria-checked", String(todo.done));
+
+    const checkboxBox = document.createElement("span");
+    checkboxBox.className = "checkbox-box";
+    checkboxBox.setAttribute("aria-hidden", "true");
+
+    const textSpan = document.createElement("span");
+    textSpan.className = "todo-text";
+    textSpan.textContent = todo.text;
+
+    toggleBtn.appendChild(checkboxBox);
+    toggleBtn.appendChild(textSpan);
+    toggleBtn.addEventListener("click", function () {
+        toggleTodo(todo.id);
+    });
+
+    const deleteBtn = document.createElement("button");
+    deleteBtn.type = "button";
+    deleteBtn.className = "btn-delete";
+    deleteBtn.textContent = "Xoá";
+    deleteBtn.setAttribute("aria-label", `Xoá công việc: ${todo.text}`);
+    deleteBtn.addEventListener("click", function () {
+        deleteTodo(todo.id);
+    });
+
+    li.appendChild(toggleBtn);
+    li.appendChild(deleteBtn);
+
+    return li;
+}
