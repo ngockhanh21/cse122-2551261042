@@ -58,5 +58,25 @@
             </nav>
         </main>
     </div>
+
+    <svg class="svg-filters" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <filter id="song">
+                <feTurbulence
+                    type="turbulence"
+                    baseFrequency="0.02 0.08"
+                    numOctaves="2"
+                    result="waveNoise"
+                />
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="waveNoise"
+                    scale="12"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+            </filter>
+        </defs>
+    </svg>
 </body>
 </html>
