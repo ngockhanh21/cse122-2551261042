@@ -1,0 +1,21 @@
+:root {
+    --title-gold: #C9A227;
+    --title-shadow-primary: rgba(201, 162, 39, 0.35);
+    --title-shadow-depth: rgba(0, 0, 0, 0.14);
+    --border-dashed: #E07B00;
+    --keyword-color: #C2410C;
+    --bg-page: #fffaf0;
+    --bg-card: #FFFFFF;
+    --bg-content-box: #fffdf7;
+    --border-soft: #f3e8d2;
+    --text-main: #292524;
+    --text-muted: #78716c;
+    --shadow-image: rgba(0, 0, 0, 0.18);
+    --shadow-card: rgba(0, 0, 0, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
