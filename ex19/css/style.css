@@ -98,3 +98,20 @@ body {
         1px 1px 0 var(--title-shadow-depth),
         2px 3px 6px var(--title-shadow-primary);
 }
+
+.content-box {
+    border: 2px dashed var(--border-dashed);
+    border-radius: 8px;
+    background-color: var(--bg-content-box);
+    padding: 18px 22px;
+}
+
+.content-box p {
+    font-size: 16.5px;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.content-box p:last-child {
+    margin-bottom: 0;
+}
