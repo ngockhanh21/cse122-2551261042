@@ -1,6 +1,7 @@
 # Bài 19: Trang địa danh “Mũi Né – Huyền bí và quyến rũ” (`ex19`)
 
 ## Mô tả bài tập
+
 Trang giới thiệu địa danh du lịch **Mũi Né** xây dựng bằng HTML5 ngữ nghĩa (`<header>`, `<main>`, `<article>`, `<figure>`, `<figcaption>`, `<footer>`) và CSS3 hiện đại:
 
 - **Ghi chú quy chuẩn nộp bài:** Theo quy định nộp bài, tệp `bai19.html` trong đề PDF được nộp với tên `ex19/index.html`.
