@@ -87,3 +87,14 @@ body {
     font-style: italic;
     color: var(--text-muted);
 }
+
+.destination-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--title-gold);
+    line-height: 1.25;
+    margin-bottom: 16px;
+    text-shadow:
+        1px 1px 0 var(--title-shadow-depth),
+        2px 3px 6px var(--title-shadow-primary);
+}
