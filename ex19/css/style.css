@@ -135,3 +135,26 @@ body {
     outline: 2px solid var(--border-dashed);
     outline-offset: 2px;
 }
+
+@media (max-width: 720px) {
+    body {
+        padding: 14px 10px;
+    }
+
+    .page-wrapper {
+        padding: 20px 18px 18px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .destination-title {
+        font-size: 24px;
+    }
+
+    .content-box {
+        padding: 16px;
+    }
+}
