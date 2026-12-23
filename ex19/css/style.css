@@ -14,6 +14,24 @@
     --shadow-card: rgba(0, 0, 0, 0.06);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --title-gold: #facc15;
+        --title-shadow-primary: rgba(250, 204, 21, 0.2);
+        --title-shadow-depth: rgba(0, 0, 0, 0.45);
+        --border-dashed: #fb923c;
+        --keyword-color: #fdba74;
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --bg-content-box: #162033;
+        --border-soft: #334155;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --shadow-image: rgba(0, 0, 0, 0.55);
+        --shadow-card: rgba(0, 0, 0, 0.45);
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -156,5 +174,11 @@ body {
 
     .content-box {
         padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .destination-media img {
+        transition: none;
     }
 }
