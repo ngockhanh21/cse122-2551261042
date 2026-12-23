@@ -115,3 +115,8 @@ body {
 .content-box p:last-child {
     margin-bottom: 0;
 }
+
+.keyword {
+    color: var(--keyword-color);
+    font-weight: 700;
+}
