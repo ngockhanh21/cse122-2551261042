@@ -52,3 +52,10 @@ body {
     letter-spacing: 0.8px;
     color: var(--border-dashed);
 }
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    align-items: start;
+}
