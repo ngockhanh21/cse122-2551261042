@@ -12,3 +12,34 @@ Trang giới thiệu địa danh du lịch **Mũi Né** xây dựng bằng HTML5
 - **Cột phải:** Tiêu đề vàng đồng `#C9A227` cỡ `28px` có bóng đổ kép (`text-shadow`); khung nội dung viền nét đứt cam `2px dashed #E07B00`, bo góc `8px`, gồm 2 đoạn văn có tô nổi bật các từ khóa địa danh (*Phan Thiết*, *đồi cát Mũi Né*, *Bình Thuận*, *Hòn Rơm*).
 
 - **Tối ưu & Accessibility:** Sử dụng biến màu `:root`, hỗ trợ chế độ tối (`prefers-color-scheme: dark`), tôn trọng `prefers-reduced-motion: reduce` và trạng thái `:focus-visible`.
+
+## Hướng dẫn thực hiện
+
+1. Clone repository về máy tính:
+
+   ```bash
+   git clone https://github.com/ngockhanh21/cse122-2551261042.git
+   cd cse122-2551261042
+   ```
+
+2. Mở thư mục `ex19` bằng VS Code hoặc các trình soạn thảo tương thích.
+3. Mở tệp `index.html` trong trình duyệt để xem kết quả.
+
+## Ảnh chụp kết quả
+
+![Kết quả bài tập 19](images/result.png)
+
+> Hình ảnh được hiển thị trong trình duyệt ở độ rộng màn hình tối đa `640px` và chế độ sáng. Khi thu nhỏ màn hình hoặc chuyển sang chế độ tối, giao diện sẽ tự động điều chỉnh.
+
+## Cấu trúc thư mục
+
+```text
+ex19/
+├── README.md
+├── index.html
+├── css/
+│   └── style.css
+└── images/
+    ├── muine.jpg
+    └── result.png
+```
