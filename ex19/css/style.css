@@ -59,3 +59,31 @@ body {
     gap: 28px;
     align-items: start;
 }
+
+.destination-media {
+    width: 100%;
+}
+
+.destination-media img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    box-shadow: 0 10px 24px var(--shadow-image);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.destination-media img:hover {
+    transform: translateY(-3px);
+}
+
+.destination-media figcaption {
+    margin-top: 8px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13.5px;
+    font-style: italic;
+    color: var(--text-muted);
+}
