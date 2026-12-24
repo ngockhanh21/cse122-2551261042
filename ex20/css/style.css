@@ -198,3 +198,11 @@ body {
 #eff-dropshadow:checked ~ .khung-anh .target-image {
     filter: drop-shadow(0 14px 16px rgba(0, 0, 0, 0.8));
 }
+
+#eff-blur:checked ~ .khung-anh .target-image {
+    filter: blur(3px);
+}
+
+#eff-wave:checked ~ .khung-anh .target-image {
+    filter: url("#song");
+}
