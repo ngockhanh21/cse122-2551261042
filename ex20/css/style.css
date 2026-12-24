@@ -73,3 +73,17 @@ body {
     gap: 16px;
     box-shadow: 0 14px 32px var(--shadow-stage);
 }
+
+.photo-figure {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.target-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+}
