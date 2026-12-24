@@ -51,6 +51,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 17 | [ex17](ex17/) | Kiểm tra dữ liệu biểu mẫu bằng JavaScript — Form Validation |
 | Bài 18 | [ex18](ex18/) | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột |
 | Bài 19 | [ex19](ex19/) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” |
+| Bài 20 | [ex20](ex20/) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter |
 
 ## Cấu trúc thư mục
 
@@ -167,6 +168,12 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 |   │   └── style.css
 |   └── images/
 ├── ex19/
+|   ├── index.html
+|   ├── README.md
+|   ├── css/
+|   │   └── style.css
+|   └── images/
+├── ex20/
 |   ├── index.html
 |   ├── README.md
 |   ├── css/
