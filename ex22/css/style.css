@@ -1,0 +1,16 @@
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --chu-phu: #475569;
+    --nut-bg: #cbd5e1;
+    --nut-tron: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
