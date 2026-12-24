@@ -42,3 +42,18 @@ body {
     flex-direction: column;
     gap: 20px;
 }
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--vien);
+    transition: border-color 0.3s ease;
+}
+
+.thanh-dau h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
