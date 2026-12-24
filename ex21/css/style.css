@@ -14,6 +14,19 @@
     --divider-menu: rgba(255, 255, 255, 0.2);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --heading-red: #F87171;
+        --topic-bg: #F59E0B;
+        --topic-text: #111827;
+        --bg-page: #0F172A;
+        --bg-card: #1E293B;
+        --border-soft: #334155;
+        --text-main: #F1F5F9;
+        --text-muted: #94A3B8;
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
