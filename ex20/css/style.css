@@ -215,3 +215,38 @@ body {
 #eff-alpha:checked ~ .khung-anh .target-image {
     opacity: 0.45;
 }
+
+.svg-filters {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.page-footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+@media (max-width: 480px) {
+    .khung-anh {
+        padding: 20px 16px 18px;
+    }
+
+    .art-text {
+        font-size: 24px;
+    }
+
+    .effect-btn {
+        padding: 8px 11px;
+        font-size: 12.5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .target-image,
+    .effect-btn {
+        transition: none;
+    }
+}
