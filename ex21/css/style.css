@@ -205,3 +205,11 @@ body {
         flex: 1;
     }
 }
+
+@media (max-width: 480px) {
+    .topic-bar {
+        flex-direction: column;
+        gap: 6px;
+        padding: 12px 26px;
+    }
+}
