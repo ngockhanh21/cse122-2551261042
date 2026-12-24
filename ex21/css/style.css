@@ -108,3 +108,17 @@ body {
     color: var(--heading-red);
     margin-bottom: 16px;
 }
+
+.topic-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 26px;
+    list-style: disc;
+    background-color: var(--topic-bg);
+    color: var(--topic-text);
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
