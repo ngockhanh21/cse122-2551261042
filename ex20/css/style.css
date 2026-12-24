@@ -206,3 +206,12 @@ body {
 #eff-wave:checked ~ .khung-anh .target-image {
     filter: url("#song");
 }
+
+#eff-mask:checked ~ .khung-anh .target-image {
+    -webkit-mask-image: radial-gradient(circle, #000 52%, transparent 95%);
+    mask-image: radial-gradient(circle, #000 52%, transparent 95%);
+}
+
+#eff-alpha:checked ~ .khung-anh .target-image {
+    opacity: 0.45;
+}
