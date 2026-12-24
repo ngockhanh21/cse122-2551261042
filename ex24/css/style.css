@@ -58,3 +58,21 @@ body {
     align-items: stretch;
     padding-top: 12px;
 }
+
+.plan {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 16px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 12px 24px var(--shadow-card);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px var(--shadow-card);
+}
