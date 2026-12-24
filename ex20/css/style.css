@@ -182,3 +182,11 @@ body {
 #eff-flipv:checked ~ .khung-anh .target-image {
     transform: scaleY(-1);
 }
+
+#eff-glow:checked ~ .khung-anh .target-image {
+    filter: brightness(1.2) drop-shadow(0 0 14px rgba(246, 211, 101, 0.85));
+}
+
+#eff-shadow:checked ~ .khung-anh .target-image {
+    filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.65));
+}
