@@ -143,3 +143,35 @@ body.toi .nut-tron {
     color: var(--chu-phu);
     transition: border-color 0.3s ease, color 0.3s ease;
 }
+
+.cong-gat:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+
+    .info-card {
+        padding: 14px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .thanh-dau,
+    .cong-gat,
+    .nut-tron,
+    .info-card,
+    .info-card h2,
+    .theme-status,
+    .page-footer {
+        transition: none;
+    }
+}
