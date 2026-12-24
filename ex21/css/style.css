@@ -226,3 +226,9 @@ body {
         padding: 12px 26px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-list a {
+        transition: none;
+    }
+}
