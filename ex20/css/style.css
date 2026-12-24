@@ -162,3 +162,15 @@ body {
     background-color: var(--btn-active);
     border-color: var(--btn-active);
 }
+
+#eff-gray:checked ~ .khung-anh .target-image {
+    filter: grayscale(1);
+}
+
+#eff-xray:checked ~ .khung-anh .target-image {
+    filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+#eff-invert:checked ~ .khung-anh .target-image {
+    filter: invert(1);
+}
