@@ -1,0 +1,21 @@
+:root {
+    --brand-red: #C62828;
+    --brand-red-dark: #8E0000;
+    --brand-red-hover: rgba(255, 255, 255, 0.14);
+    --heading-red: #A61C1C;
+    --topic-bg: #FFE082;
+    --topic-text: #1F2937;
+    --bg-page: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --border-soft: #E5E7EB;
+    --text-main: #1F2937;
+    --text-muted: #64748B;
+    --text-on-red: #FFFFFF;
+    --divider-menu: rgba(255, 255, 255, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
