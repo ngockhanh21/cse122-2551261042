@@ -1,0 +1,20 @@
+:root {
+    --bg-page: #f5f7ff;
+    --bg-card: #ffffff;
+    --bg-badge: #eef2ff;
+    --bg-btn-subtle: #f1f5f9;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border-card: #e2e8f0;
+    --accent: #4f46e5;
+    --accent-hover: #4338ca;
+    --accent-soft: #eef2ff;
+    --shadow-card: rgba(15, 23, 42, 0.08);
+    --shadow-hot: rgba(79, 70, 229, 0.22);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
