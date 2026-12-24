@@ -128,3 +128,20 @@ body {
 .effect-btn:active {
     transform: scale(0.96);
 }
+
+#eff-gray:focus-visible ~ .thanh-nut label[for="eff-gray"],
+#eff-xray:focus-visible ~ .thanh-nut label[for="eff-xray"],
+#eff-invert:focus-visible ~ .thanh-nut label[for="eff-invert"],
+#eff-fliph:focus-visible ~ .thanh-nut label[for="eff-fliph"],
+#eff-flipv:focus-visible ~ .thanh-nut label[for="eff-flipv"],
+#eff-glow:focus-visible ~ .thanh-nut label[for="eff-glow"],
+#eff-shadow:focus-visible ~ .thanh-nut label[for="eff-shadow"],
+#eff-bold-shadow:focus-visible ~ .thanh-nut label[for="eff-bold-shadow"],
+#eff-dropshadow:focus-visible ~ .thanh-nut label[for="eff-dropshadow"],
+#eff-blur:focus-visible ~ .thanh-nut label[for="eff-blur"],
+#eff-wave:focus-visible ~ .thanh-nut label[for="eff-wave"],
+#eff-mask:focus-visible ~ .thanh-nut label[for="eff-mask"],
+#eff-alpha:focus-visible ~ .thanh-nut label[for="eff-alpha"] {
+    outline: 2px solid var(--btn-active);
+    outline-offset: 2px;
+}
