@@ -35,3 +35,18 @@ body {
     flex-direction: column;
     gap: 28px;
 }
+
+.pricing-header {
+    text-align: center;
+}
+
+.pricing-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.pricing-subtitle {
+    font-size: 15px;
+    color: var(--text-muted);
+}
