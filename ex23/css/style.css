@@ -52,3 +52,9 @@ body {
     font-size: 14.5px;
     color: var(--text-muted);
 }
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
