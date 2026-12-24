@@ -190,3 +190,11 @@ body {
 #eff-shadow:checked ~ .khung-anh .target-image {
     filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.65));
 }
+
+#eff-bold-shadow:checked ~ .khung-anh .target-image {
+    filter: drop-shadow(10px 10px 0 rgba(13, 110, 253, 0.75));
+}
+
+#eff-dropshadow:checked ~ .khung-anh .target-image {
+    filter: drop-shadow(0 14px 16px rgba(0, 0, 0, 0.8));
+}
