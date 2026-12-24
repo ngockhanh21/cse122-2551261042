@@ -1,0 +1,29 @@
+:root {
+    --bg-page: #0d1117;
+    --bg-stage: #1c2226;
+    --bg-btn: #212830;
+    --bg-btn-hover: #303944;
+    --border-btn: #3a4450;
+    --btn-active: #0d6efd;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --gold-start: #f6d365;
+    --gold-mid: #d4a33b;
+    --gold-end: #b8860b;
+    --shadow-stage: rgba(0, 0, 0, 0.45);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
