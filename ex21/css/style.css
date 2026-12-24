@@ -171,3 +171,37 @@ body {
     outline: 2px solid var(--topic-bg);
     outline-offset: -2px;
 }
+
+@media (max-width: 768px) {
+    .portal-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc"
+            "footer";
+    }
+
+    .portal-banner {
+        padding: 14px 16px;
+    }
+
+    .banner-title {
+        font-size: 20px;
+    }
+
+    .portal-main {
+        padding: 18px 16px;
+    }
+
+    .portal-ads {
+        flex-direction: row;
+        border-left: none;
+        border-top: 1px solid var(--border-soft);
+    }
+
+    .ad-item {
+        flex: 1;
+    }
+}
