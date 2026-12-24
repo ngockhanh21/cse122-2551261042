@@ -37,3 +37,18 @@ body {
     flex-direction: column;
     gap: 24px;
 }
+
+.gallery-header {
+    text-align: center;
+}
+
+.gallery-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.gallery-subtitle {
+    font-size: 14.5px;
+    color: var(--text-muted);
+}
