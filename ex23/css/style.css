@@ -58,3 +58,17 @@ body {
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
+
+.o-anh {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--bg-card);
+    box-shadow: 0 8px 20px var(--shadow-card);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.o-anh:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px var(--shadow-hover);
+}
