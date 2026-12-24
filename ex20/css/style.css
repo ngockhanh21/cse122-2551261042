@@ -87,3 +87,15 @@ body {
     display: block;
     transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
 }
+
+.art-text {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    background: linear-gradient(90deg, var(--gold-start), var(--gold-mid), var(--gold-end), var(--gold-start));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
