@@ -174,3 +174,11 @@ body {
 #eff-invert:checked ~ .khung-anh .target-image {
     filter: invert(1);
 }
+
+#eff-fliph:checked ~ .khung-anh .target-image {
+    transform: scaleX(-1);
+}
+
+#eff-flipv:checked ~ .khung-anh .target-image {
+    transform: scaleY(-1);
+}
