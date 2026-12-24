@@ -38,3 +38,32 @@ body {
         "footer footer footer";
     min-height: 100vh;
 }
+
+.portal-banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    color: var(--text-on-red);
+    background-color: var(--brand-red);
+    background-image:
+        linear-gradient(rgba(198, 40, 40, 0.78), rgba(198, 40, 40, 0.78)),
+        url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.banner-title {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.25;
+}
