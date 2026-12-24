@@ -145,3 +145,20 @@ body {
     outline: 2px solid var(--btn-active);
     outline-offset: 2px;
 }
+
+#eff-gray:checked ~ .thanh-nut label[for="eff-gray"],
+#eff-xray:checked ~ .thanh-nut label[for="eff-xray"],
+#eff-invert:checked ~ .thanh-nut label[for="eff-invert"],
+#eff-fliph:checked ~ .thanh-nut label[for="eff-fliph"],
+#eff-flipv:checked ~ .thanh-nut label[for="eff-flipv"],
+#eff-glow:checked ~ .thanh-nut label[for="eff-glow"],
+#eff-shadow:checked ~ .thanh-nut label[for="eff-shadow"],
+#eff-bold-shadow:checked ~ .thanh-nut label[for="eff-bold-shadow"],
+#eff-dropshadow:checked ~ .thanh-nut label[for="eff-dropshadow"],
+#eff-blur:checked ~ .thanh-nut label[for="eff-blur"],
+#eff-wave:checked ~ .thanh-nut label[for="eff-wave"],
+#eff-mask:checked ~ .thanh-nut label[for="eff-mask"],
+#eff-alpha:checked ~ .thanh-nut label[for="eff-alpha"] {
+    background-color: var(--btn-active);
+    border-color: var(--btn-active);
+}
