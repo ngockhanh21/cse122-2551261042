@@ -57,3 +57,30 @@ body {
     font-size: 24px;
     font-weight: 700;
 }
+
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--nut-bg);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease;
+}
+
+.nut-tron {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--nut-tron);
+    transition: transform 0.3s ease;
+}
+
+body.toi .nut-tron {
+    transform: translateX(32px);
+}
