@@ -41,3 +41,5 @@ const toggleTheme = () => {
 };
 
 toggleBtn.addEventListener("click", toggleTheme);
+
+applyTheme(loadSavedTheme());
