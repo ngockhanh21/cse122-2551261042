@@ -23,12 +23,12 @@ Bảng giá khoá học 3 gói (**Starter**, **Pro**, **Team**) xây dựng thu�
    cd cse122-2551261042
    ```
 
-2. Mở thư mục `ex23` bằng VS Code hoặc các trình soạn thảo tương thích.
+2. Mở thư mục `ex24` bằng VS Code hoặc các trình soạn thảo tương thích.
 3. Mở tệp `index.html` trong trình duyệt để xem kết quả.
 
 ## Ảnh chụp kết quả
 
-![Kết quả bài tập 23](images/result.png)
+![Kết quả bài tập 24](images/result.png)
 
 > Hình ảnh được hiển thị trong trình duyệt ở độ rộng màn hình tối đa `640px` và chế độ sáng. Khi thu nhỏ màn hình hoặc chuyển sang chế độ tối, giao diện sẽ tự động điều chỉnh.
 
