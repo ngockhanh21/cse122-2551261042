@@ -176,3 +176,24 @@ body {
     outline: 3px solid var(--accent);
     outline-offset: 2px;
 }
+
+@media (max-width: 768px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    .pricing-header h1 {
+        font-size: 26px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding-top: 0;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
