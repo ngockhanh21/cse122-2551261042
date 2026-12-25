@@ -2,3 +2,10 @@ const body = document.body;
 const toggleBtn = document.getElementById("theme-toggle");
 const themeStatus = document.getElementById("theme-status");
 const STORAGE_KEY = "ex22-theme";
+
+const updateUI = (isDark) => {
+    toggleBtn.setAttribute("aria-checked", String(isDark));
+    themeStatus.textContent = isDark
+        ? "Đây là giao diện ở chế độ TỐI (đang bật)."
+        : "Đây là giao diện ở chế độ SÁNG (đang bật).";
+};
