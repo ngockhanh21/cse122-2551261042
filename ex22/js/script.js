@@ -14,3 +14,11 @@ const applyTheme = (isDark) => {
     body.classList.toggle("toi", isDark);
     updateUI(isDark);
 };
+
+const saveTheme = (isDark) => {
+    try {
+        localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light");
+    } catch {
+    
+    }
+};
