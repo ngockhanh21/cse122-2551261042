@@ -22,3 +22,14 @@ const saveTheme = (isDark) => {
     
     }
 };
+
+const loadSavedTheme = () => {
+    try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "light") return false;
+        if (saved === "dark") return true;
+    } catch {
+        return true;
+    }
+    return true;
+};
