@@ -224,3 +224,13 @@ body {
         transform: none;
     }
 }
+
+@media (max-width: 480px) {
+    .plan {
+        padding: 22px 18px;
+    }
+
+    .plan-price {
+        font-size: 34px;
+    }
+}
