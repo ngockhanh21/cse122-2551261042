@@ -211,3 +211,16 @@ body {
         transform: none;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .plan-btn {
+        transition: none;
+    }
+
+    .plan:hover,
+    .plan.hot:hover,
+    .plan-btn:active {
+        transform: none;
+    }
+}
