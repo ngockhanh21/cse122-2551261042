@@ -54,6 +54,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 20 | [ex20](ex20/) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter |
 | Bài 21 | [ex21](ex21/) | Bố cục cổng thông tin 4 vùng với CSS Grid Areas |
 | Bài 22 | [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS |
+| Bài 23 | [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom |
 
 ## Cấu trúc thư mục
 
@@ -196,6 +197,12 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   │   └── script.js
 │   └── images/
 │       └── result.png
+├── ex23/
+|   ├── index.html
+|   ├── README.md
+|   ├── css/
+|   │   └── style.css
+|   └── images/
 
 ```
 
