@@ -4,7 +4,7 @@ Repository lưu trữ toàn bộ bài tập thực hành môn **CSE122 - Phát t
 
 ## Mô tả
 
-Chuỗi bài tập thực hành rèn luyện kĩ năng xây dựng giao diện web từ cơ bản đến nâng cao bằng HTML5, CSS3 và JavaScrpit thuần túy, không sử dụng framework hay công cụ build.
+Chuỗi bài tập thực hành rèn luyện kĩ năng xây dựng giao diện web từ cơ bản đến nâng cao bằng HTML5, CSS3 và JavaScript thuần túy, không sử dụng framework hay công cụ build.
 
 Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 
