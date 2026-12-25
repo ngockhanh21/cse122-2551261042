@@ -9,3 +9,8 @@ const updateUI = (isDark) => {
         ? "Đây là giao diện ở chế độ TỐI (đang bật)."
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 };
+
+const applyTheme = (isDark) => {
+    body.classList.toggle("toi", isDark);
+    updateUI(isDark);
+};
