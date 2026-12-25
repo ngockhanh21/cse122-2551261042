@@ -16,6 +16,19 @@
     --focus-ring: #2563eb;
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border-soft: #334155;
+        --shadow-card: rgba(0, 0, 0, 0.45);
+        --shadow-hover: rgba(0, 0, 0, 0.65);
+        --focus-ring: #60a5fa;
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
