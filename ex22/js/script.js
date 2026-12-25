@@ -33,3 +33,9 @@ const loadSavedTheme = () => {
     }
     return true;
 };
+
+const toggleTheme = () => {
+    const isDark = !body.classList.contains("toi");
+    applyTheme(isDark);
+    saveTheme(isDark);
+};
