@@ -13,6 +13,20 @@
     --shadow-hot: rgba(79, 70, 229, 0.22);
 }
 
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --bg-badge: rgba(79, 70, 229, 0.22);
+        --bg-btn-subtle: #334155;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border-card: #334155;
+        --accent-soft: rgba(79, 70, 229, 0.28);
+        --shadow-card: rgba(0, 0, 0, 0.35);
+    }
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
