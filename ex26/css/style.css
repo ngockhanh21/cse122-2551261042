@@ -21,3 +21,19 @@ body {
 main {
     flex: 1;
 }
+
+@media (max-width: 576px) {
+    .club-card .card-body {
+        padding: 1.25rem;
+    }
+
+    .btn-solid {
+        width: 100%;
+        margin-right: 0 !important;
+        margin-bottom: 0.5rem;
+    }
+
+    .btn-solid:last-child {
+        margin-bottom: 0;
+    }
+}
