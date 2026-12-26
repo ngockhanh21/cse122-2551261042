@@ -29,3 +29,10 @@ main {
 .card:hover {
     transform: translateY(-4px);
 }
+
+.nav-link:focus-visible,
+.btn-outline:focus-visible,
+.navbar-toggler:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
