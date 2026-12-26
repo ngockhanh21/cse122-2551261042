@@ -3,3 +3,11 @@
     object-fit: cover;
 }
 
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-text {
+    flex: 1;
+}
