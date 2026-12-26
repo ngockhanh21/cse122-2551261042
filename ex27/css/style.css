@@ -31,3 +31,11 @@ main {
 details[open] > .accordion-header .accordion-icon {
     transform: rotate(180deg);
 }
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+}
