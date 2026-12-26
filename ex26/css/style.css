@@ -11,3 +11,13 @@ fieldset.form-group {
 fieldset.form-group legend {
     margin-bottom: 0.5rem;
 }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
