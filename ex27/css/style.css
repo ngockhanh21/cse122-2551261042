@@ -39,3 +39,12 @@ details[open] > .accordion-header .accordion-icon {
     gap: 1rem;
     cursor: pointer;
 }
+
+.dialog {
+    max-width: 520px;
+    width: calc(100% - 2rem);
+}
+
+#mdBody {
+    line-height: 1.6;
+}
