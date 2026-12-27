@@ -12,3 +12,8 @@
         padding: 1rem !important;
     }
 }
+
+.table td:nth-child(5) {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
