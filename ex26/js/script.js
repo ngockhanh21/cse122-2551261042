@@ -36,6 +36,10 @@ const handleSubmit = (e) => {
         document.getElementById(!hoTen ? "hoTen" : "maSv").focus();
         return;
     }
-    
+
     showSuccessMessage(hoTen, maSv, lop, kyNang);
+};
+
+const handleReset = () => {
+    hideSuccessMessage();
 };
