@@ -58,6 +58,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 24 | [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) |
 | Bài 25 | [ex25](ex25/) | Trang du lịch với Navbar & Grid |
 | Bài 26 | [ex26](ex26/) | Form đăng ký CLB Lập trình Web với Bootstrap |
+| Bài 27 | [ex27](ex27/) | Trang sản phẩm du lịch với Card, Modal & Accordion |
 
 ## Cấu trúc thư mục
 
@@ -227,6 +228,12 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   │   └── script.js
 │   └── images/
 │       └── result.png
+├── ex27/
+|   ├── index.html
+|   ├── README.md
+|   ├── css/
+|   │   └── style.css
+|   └── images/
 ```
 
 ## Liên hệ
