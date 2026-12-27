@@ -43,3 +43,6 @@ const handleSubmit = (e) => {
 const handleReset = () => {
     hideSuccessMessage();
 };
+
+form.addEventListener("submit", handleSubmit);
+form.addEventListener("reset", handleReset);
