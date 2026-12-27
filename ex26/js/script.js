@@ -16,3 +16,20 @@ const hideSuccessMessage = () => {
     resultBox.classList.add("d-none");
     resultBox.textContent = "";
 };
+
+const handleSubmit = (e) => {
+    e.preventDefault();
+
+    if (!form.checkValidity()) {
+        form.reportValidity();
+        hideSuccessMessage();
+        return;
+    }
+
+    const hoTen = document.getElementById("hoTen").value.trim();
+    const maSv = document.getElementById("maSv").value.trim();
+    const lop = document.getElementById("lop").value;
+    const kyNang = getSelectedSkill();
+
+    showSuccessMessage(hoTen, maSv, lop, kyNang);
+};
