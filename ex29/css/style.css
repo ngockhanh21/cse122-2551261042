@@ -6,3 +6,9 @@
 .table td {
     white-space: nowrap;
 }
+
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1rem !important;
+    }
+}
