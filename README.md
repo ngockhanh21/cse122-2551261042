@@ -56,6 +56,8 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 22 | [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS |
 | Bài 23 | [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom |
 | Bài 24 | [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) |
+| Bài 25 | [ex25](ex25/) | Trang du lịch với Navbar & Grid |
+| Bài 26 | [ex26](ex26/) | Form đăng ký CLB Lập trình Web với Bootstrap |
 
 ## Cấu trúc thư mục
 
@@ -210,7 +212,21 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 |   ├── css/
 |   │   └── style.css
 |   └── images/
-
+├── ex25/
+|   ├── index.html
+|   ├── README.md
+|   ├── css/
+|   │   └── style.css
+|   └── images/
+├── ex26/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── result.png
 ```
 
 ## Liên hệ
