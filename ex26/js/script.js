@@ -31,5 +31,11 @@ const handleSubmit = (e) => {
     const lop = document.getElementById("lop").value;
     const kyNang = getSelectedSkill();
 
+    if (!hoTen || !maSv) {
+        hideSuccessMessage();
+        document.getElementById(!hoTen ? "hoTen" : "maSv").focus();
+        return;
+    }
+    
     showSuccessMessage(hoTen, maSv, lop, kyNang);
 };
