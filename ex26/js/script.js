@@ -11,3 +11,8 @@ const showSuccessMessage = (hoTen, maSv, lop, kyNang) => {
         `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
     resultBox.classList.remove("d-none");
 };
+
+const hideSuccessMessage = () => {
+    resultBox.classList.add("d-none");
+    resultBox.textContent = "";
+};
