@@ -28,7 +28,7 @@ Biểu mẫu **“Đăng ký Câu lạc bộ Lập trình Web”** xây dựng b
 
 ![Kết quả bài tập 26](images/result.png)
 
-> Hình ảnh được hiển thị trong trình duyệt ở độ rộng màn hình tối đa `640px` và chế độ sáng. Khi thu nhỏ màn hình hoặc chuyển sang chế độ tối, giao diện sẽ tự động điều chỉnh.
+> Hình ảnh được hiển thị trong trình duyệt ở độ rộng màn hình desktop (khung biểu mẫu tối đa `720px`). Khi thu nhỏ màn hình xuống di động (`<= 576px`), các cột và nút bấm sẽ tự động xếp chồng gọn gàng.
 
 ## Cấu trúc thư mục
 
