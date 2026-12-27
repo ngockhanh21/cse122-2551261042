@@ -26,14 +26,26 @@ const handleSubmit = (e) => {
         return;
     }
 
-    const hoTen = document.getElementById("hoTen").value.trim();
-    const maSv = document.getElementById("maSv").value.trim();
+    const hoTenInput = document.getElementById("hoTen");
+    const maSvInput = document.getElementById("maSv");
+    const hoTen = hoTenInput.value.trim();
+    const maSv = maSvInput.value.trim();
     const lop = document.getElementById("lop").value;
     const kyNang = getSelectedSkill();
 
-    if (!hoTen || !maSv) {
+    if (!hoTen) {
         hideSuccessMessage();
-        document.getElementById(!hoTen ? "hoTen" : "maSv").focus();
+        hoTenInput.setCustomValidity("Vui lòng nhập họ và tên hợp lệ.");
+        hoTenInput.reportValidity();
+        hoTenInput.setCustomValidity("");
+        return;
+    }
+
+    if (!maSv) {
+        hideSuccessMessage();
+        maSvInput.setCustomValidity("Vui lòng nhập mã sinh viên hợp lệ.");
+        maSvInput.reportValidity();
+        maSvInput.setCustomValidity("");
         return;
     }
 
