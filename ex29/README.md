@@ -28,7 +28,7 @@ Trang **“Bảng kết quả học tập”** chuẩn quản trị kèm phân t
 
 ![Kết quả bài tập 29](images/result.png)
 
-> Hình ảnh được hiển thị trong trình duyệt ở độ rộng màn hình tối đa `640px` và chế độ sáng. Khi thu nhỏ màn hình hoặc chuyển sang chế độ tối, giao diện sẽ tự động điều chỉnh.
+> Hình ảnh được hiển thị trong trình duyệt ở độ rộng màn hình desktop (khung nội dung tối đa `960px`) và chế độ sáng. Khi thu nhỏ màn hình xuống di động (`<= 576px`) hoặc chuyển sang chế độ tối, giao diện sẽ tự động điều chỉnh.
 
 ## Cấu trúc thư mục
 
