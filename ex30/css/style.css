@@ -32,3 +32,13 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
