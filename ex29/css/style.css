@@ -1,16 +1,19 @@
+:root {
+    --container-max-width: 960px;
+    --primary: #0d6efd;
+    --bg-page: #f8f9fa;
+    --surface: #ffffff;
+    --text-main: #212529;
+    --border-color: #dee2e6;
+}
+
 .container {
-    max-width: 960px;
+    max-width: var(--container-max-width);
 }
 
 .table th,
 .table td {
     white-space: nowrap;
-}
-
-@media (max-width: 576px) {
-    .card-body {
-        padding: 1rem !important;
-    }
 }
 
 .table td:nth-child(5) {
@@ -19,8 +22,34 @@
 }
 
 .page-link:focus-visible {
-    outline: 2px solid #0d6efd;
+    outline: 2px solid var(--primary);
     outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+    .card .card-body.p-7 {
+        padding: 1rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --surface: #1e293b;
+        --text-main: #e2e8f0;
+        --border-color: #334155;
+    }
+
+    body.bg-1 {
+        background-color: var(--bg-page);
+        color: var(--text-main);
+    }
+
+    .card {
+        background-color: var(--surface);
+        color: var(--text-main);
+        border-color: var(--border-color);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
