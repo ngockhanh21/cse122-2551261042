@@ -59,6 +59,7 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 | Bài 25 | [ex25](ex25/) | Trang du lịch với Navbar & Grid |
 | Bài 26 | [ex26](ex26/) | Form đăng ký CLB Lập trình Web với Bootstrap |
 | Bài 27 | [ex27](ex27/) | Trang sản phẩm du lịch với Card, Modal & Accordion |
+| Bài 28 | [ex28](ex28/) | Trình chiếu ảnh Carousel & Tabs |
 
 ## Cấu trúc thư mục
 
@@ -229,6 +230,12 @@ Các quy chuẩn kĩ thuật được áp dụng cho toàn bộ các bài tập:
 │   └── images/
 │       └── result.png
 ├── ex27/
+|   ├── index.html
+|   ├── README.md
+|   ├── css/
+|   │   └── style.css
+|   └── images/
+├── ex28/
 |   ├── index.html
 |   ├── README.md
 |   ├── css/
